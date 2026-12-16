@@ -206,8 +206,6 @@ document.addEventListener('change',e=>{if(e.target.id==='pa-install-check'){paIn
 // 0.4.2-dev · inicio aprobado, ayuda contextual y validación local
 delete sections.seguridad; delete sections.glosario; delete sections.fuentes; delete sections.validaciones; delete sections.laboratorio;
 sections.sos='Ayuda';
-paHeadDoc='Documentado: embalaje y fotografías Superlux HD671';
-
 // Especificaciones de los equipos: prioridad a etiquetas y embalajes de las unidades del centro.
 for (const d of (data.dispositivos||[])) {
   if (d.id==='DEV-001') Object.assign(d,{titulo:'Depusheng PA-8 DSP256',contenido:'Una mesa de mezclas con seis entradas MIC/LINE, dos canales estéreo 7/8 y 9/10, procesador DSP256, ecualizador gráfico de siete bandas y conexión USB. Etiqueta de alimentación: AC 110–220 V, 50/60 Hz. En el centro se ha comprobado la grabación conjunta de cuatro micrófonos en una pista mono y el retorno de audio del ordenador por USB. Compatibilidad con la red nominal de 230 V y detalles de enrutamiento interno pendientes de acreditación.',estado:'Fotografías y etiqueta de la unidad del centro'});
