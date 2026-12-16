@@ -18,3 +18,11 @@ Esta rama contiene únicamente los archivos estáticos preparados para GitHub Pa
 Para actualizar una versión, copiar a su carpeta los archivos del commit correspondiente y crear un nuevo commit en `gh-pages`. Mantener el código fuente y el control de cambios en sus ramas originales.
 
 La candidata se publica para pruebas. No se considera validada ni definitiva hasta completar las comprobaciones visuales, funcionales y PWA.
+
+
+## 0.4.5-dev · 17/12/2026
+
+- Origen: `2dbe505b2e6c37e40771771f61a6aa1300ad2262`.
+- Galería del equipamiento y consolidación editorial.
+- Ruta `/0.4.5-dev/` con manifiesto y caché propios.
+- Se conservan las versiones 0.3.1 y 0.4.4-dev.
