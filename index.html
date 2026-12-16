@@ -135,7 +135,7 @@ const PA_PHOTOS={"mesa":"data:image/webp;base64,UklGRkoNAgBXRUJQVlA4ID4NAgCwGQed
 /* Podcast Aula 0.4.4-dev · documentación fotográfica del 16/12/2026 */
 const paVer='0.4.4-dev', paDate='16/12/2026';
 const paDoc='Documentado: fotografías del equipo del centro, '+paDate;
-const paMicDoc='Documentado: embalaje Takstar SM-10 y manual de uso';
+const paHeadDoc='Documentado: embalaje Superlux HD671 y fotografías del equipo del centro'; const paMicDoc='Documentado: embalaje Takstar SM-10 y manual de uso';
 const paEqNames=['63 Hz','150 Hz','400 Hz','1 kHz','2,5 kHz','6,4 kHz','15 kHz'];
 for(let i=28;i<35;i++)Object.assign(mixer[i],{titulo:paEqNames[i-28],estado:paDoc,pendiente:'Frecuencia y escala ±12 dB verificadas en la serigrafía. Ruta de aplicación USB/PHONE aún pendiente de prueba.'});
 Object.assign(mixer[29],{contenido:'150 Hz: influye en el cuerpo y los graves de la voz.'});Object.assign(mixer[34],{contenido:'15 kHz: modifica la zona más alta de los agudos.'});
@@ -599,7 +599,7 @@ for(const item of (data.glosario||[]))if(String(item.titulo||'').toLowerCase()==
 if(typeof paTermDefs!=='undefined')paTermDefs.phantom='Alimentación que la mesa puede enviar por XLR a micrófonos compatibles. En esta unidad no se debe activar hasta acreditar la compatibilidad eléctrica de la mesa con la red nominal de 230 V.';
 
 
-const PA_PWA_CACHE='podcast-aula-shell-0.4.4-audit-1';
+const PA_PWA_CACHE='podcast-aula-shell-0.4.4-audit-2';
 let paPwaStatus='La instalación requiere HTTPS y un navegador compatible.';
 if('serviceWorker' in navigator && 'caches' in window && (location.protocol==='https:' || location.hostname==='localhost')){
  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(async registration=>{
