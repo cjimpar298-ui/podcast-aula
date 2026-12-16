@@ -96,3 +96,8 @@ La presencia de HTTPS y el registro del service worker no certifican por sí sol
 ## Criterio de publicación
 
 No fusionar esta rama con `main` hasta completar las comprobaciones manuales y resolver o mantener expresamente documentados los bloqueos técnicos. La publicación no certifica la compatibilidad eléctrica ni sustituye la validación física de los equipos.
+
+
+## Incidencia de arranque detectada en Safari móvil · 17/12/2026
+
+La cabecera y el buscador aparecían sin navegación ni contenido. Se reprodujo una excepción `ReferenceError: paHeadDoc is not defined` al ejecutar el script completo con un DOM simulado. Se declara la referencia documental del Superlux HD671 y se incrementa la versión de caché. Se comprobó la generación de contenido para Inicio, Mesa, Instalación, Takstar, HA400, Superlux, Cableado, Grabar, Ayuda, Preparación y Laboratorio con el DOM simulado. La comprobación visual en Safari y las pruebas interactivas y PWA siguen pendientes.
