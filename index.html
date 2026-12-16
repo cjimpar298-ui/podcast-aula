@@ -215,7 +215,20 @@ if(current==='instalar')el.insertAdjacentHTML('afterbegin',paInstall());if(curre
 if(current==='validaciones')el.innerHTML=el.innerHTML.replace('0.4.4-dev · Candidata de desarrollo del módulo Depusheng. Sin validación física. Sin PWA. No oficial.','0.4.4-dev · Candidata con fotografías, especificaciones y nuevos asistentes. Sin validación física completa. Sin PWA. No oficial.');if(current==='sos')el.insertAdjacentHTML('afterbegin','<p class="pa-help">Diagnóstico orientativo, no sustituye revisión técnica. No manipular conexiones con phantom activo. No hacer pruebas con cables USB no autorizados.</p>');};
 // Manejadores con captura: conservan navegación anterior y evitan duplicar eventos.
 function paActivatePart(el){let [key,idx]=el.dataset.paPart.split(':');paPartState[key]=+idx;let y=window.scrollY;render();window.scrollTo(0,y);let candidates=[...document.querySelectorAll('[data-pa-part]')];let same=candidates.find(x=>x.dataset.paPart===el.dataset.paPart&&x.tagName===el.tagName);same?.focus({preventScroll:true});}
-document.addEventListener('click',e=>{let el=e.target.closest('[data-pa-part],[data-pa-install],[data-pa-ph],[data-pa-zoom],#pa-ha-reset');if(!el)return;e.preventDefault();e.stopImmediatePropagation();if(el.dataset.paPart){paActivatePart(el);return}if(el.dataset.paZoom){if($('zoomContent')&&$('zoom')){$('zoomContent').innerHTML=`<img class="pa-photo" src="${PA_PHOTOS[el.dataset.paZoom]}" alt="Fotografía ampliada">`;$('zoom').showModal()}return}if(el.dataset.paInstall){let a=el.dataset.paInstall;if(a==='back')paInstallIndex=Math.max(0,paInstallIndex-1);if(a==='next')paInstallIndex=Math.min(paInstallSteps.length-1,paInstallIndex+1);if(a==='pending'){paInstallAnswers[paInstallIndex]=false;for(let i=paInstallIndex+1;i<paInstallSteps.length;i++)delete paInstallAnswers[i];paInstallIndex=Math.min(paInstallSteps.length-1,paInstallIndex+1)}if(a==='reset'){paInstallIndex=0;paInstallAnswers={}}render();document.querySelector('.pa-step')?.scrollIntoView({block:'start'});return}if(el.dataset.paPh){let a=el.dataset.paPh;paPhantomStep=a==='reset'?0:Math.min(3,Math.max(0,paPhantomStep+(a==='next'?1:-1)));$('pa-phantom').outerHTML=paPhantomLab();return}if(el.id==='pa-ha-reset'){document.querySelectorAll('[data-pa-ha]').forEach(x=>{x.value=0});paUpdateHA();}},true);
+document.addEventListener('click',e=>{let el=e.target.closest('[data-pa-part],[data-pa-install],[data-pa-ph],[data-pa-zoom],#pa-ha-reset');if(!el)return;e.preventDefault();e.stopImmediatePropagation();if(el.dataset.paPart){paActivatePart(el);return}if(el.dataset.paZoom){if($('zoomContent')&&$('zoom')){$('zoomContent').innerHTML=`<img class="pa-photo" src="${PA_PHOTOS[el.dataset.paZoom]}" alt="Fotografía ampliada">`;$('zoom').showModal()}return}if(el.dataset.paInstall){
+ let act=el.dataset.paInstall;
+ if(act==='next'&&paInstallIndex>=6&&!paSafetyReleased){render();document.querySelector('.pa-step')?.scrollIntoView({block:'start'});return}
+ if(act==='back')paInstallIndex=Math.max(0,paInstallIndex-1);
+ if(act==='next')paInstallIndex=Math.min(paInstallSteps.length-1,paInstallIndex+1);
+ if(act==='pending'){paInstallAnswers[paInstallIndex]=false;for(let i=paInstallIndex+1;i<paInstallSteps.length;i++)delete paInstallAnswers[i];paInstallIndex=Math.min(paInstallSteps.length-1,paInstallIndex+1)}
+ if(act==='reset'){paInstallIndex=0;paInstallAnswers={}}
+ render();document.querySelector('.pa-step')?.scrollIntoView({block:'start'});return
+}if(el.dataset.paPh){
+ let act=el.dataset.paPh;
+ if(act==='next'&&paPhantomStep>=1&&!paSafetyReleased){paPhantomStep=1;const ph=$('pa-phantom');if(ph)ph.outerHTML=paPhantomLab();return}
+ paPhantomStep=act==='reset'?0:Math.min(3,Math.max(0,paPhantomStep+(act==='next'?1:-1)));
+ const ph=$('pa-phantom');if(ph)ph.outerHTML=paPhantomLab();return
+}if(el.id==='pa-ha-reset'){document.querySelectorAll('[data-pa-ha]').forEach(x=>{x.value=0});paUpdateHA();}},true);
 document.addEventListener('keydown',e=>{if(e.target.matches('rect[data-pa-part]')&&['Enter',' '].includes(e.key)){e.preventDefault();e.stopImmediatePropagation();paActivatePart(e.target)}},true);
 function paUpdateHA(){let vals=[...document.querySelectorAll('[data-pa-ha]')].map(t=>{let i=t.dataset.paHa,v=+t.value;$('pa-haval-'+i).textContent=v;$('pa-habar-'+i).style.width=v*10+'%';return v});$('pa-ha-feedback').textContent=vals.every(v=>v===0)?'Todos los niveles están al mínimo.':vals.some(v=>v>=8)?'Nivel alto simulado: en el equipo real, reduce el volumen y ajusta gradualmente.':'Cada mando modifica solo su salida de escucha.';}
 function paUpdatePath(){let mic=$('pa-path-mic').checked,power=$('pa-path-power').checked,mute=$('pa-path-mute').checked;let ok=mic&&power;for(const [id,val] of [['pa-path-a',mic],['pa-path-b',ok],['pa-path-c',ok&&!mute]])$(id).classList.toggle('on',val);$('pa-path-feedback').textContent=!mic?'Micrófono desconectado.':!power?'Falta alimentación phantom para el SM-10.':mute?'MUTE interrumpe la mezcla en este ejemplo.':'Señal conceptual hasta la mezcla; las rutas reales USB y PHONE requieren validación.'}
@@ -330,7 +343,7 @@ const paTermDefs={
   'pk':'Indicador de pico. Si se enciende durante la voz, puede avisar de un nivel de entrada excesivo.',
   'dsp':'Procesamiento digital de señal; en esta mesa incluye los programas de efectos.',
   'pad':'Atenuador del micrófono que reduce la señal de entrada para fuentes intensas.',
-  'dBfs':'Unidad de nivel digital. 0 dBFS es el máximo representable; alcanzar ese límite provoca recorte digital.',
+  'dbfs':'Unidad de nivel digital. 0 dBFS es el máximo representable; alcanzar ese límite provoca recorte digital.',
   'mono':'Audio de un solo canal. En el estudio, los cuatro micrófonos se graban juntos en una única pista mono.',
   'usb otg':'Conexión USB de la mesa. El comportamiento de canales y el cableado no deben extrapolarse a otras variantes.',
   'usb2.0 device':'Nombre con el que el ordenador reconoce localmente la interfaz USB de la mesa.'
@@ -406,17 +419,18 @@ ficha=function(r){
 const paRenderBase042=render;
 render=function(){
   paRenderBase042();
-  $('nav').innerHTML=[
-    ['inicio','Inicio'],['funciones','Mesa'],['grabar','Grabar'],['sos','Ayuda']
-  ].map(([k,v])=>'<button type="button" data-go="'+k+'" aria-current="'+(current===k)+'">'+v+'</button>').join('');
+  const hasSearch=Boolean($('search').value.trim());
+  $('nav').innerHTML=[['inicio','Inicio'],['funciones','Mesa'],['grabar','Grabar'],['sos','Ayuda']].map(([k,v])=>'<button type="button" data-go="'+k+'" aria-current="'+(current===k)+'">'+v+'</button>').join('');
   $('extra').hidden=true;$('extra').innerHTML='';
-  if(current==='inicio')$('view').innerHTML=paHomeMarkup();
-  if(current==='sos'){const h=$('view').querySelector('h2');if(h)h.textContent='Ayuda y resolución de problemas';}
-  if(current==='instalar')$('view').innerHTML=paInstall();
-  if(current==='micro')$('view').innerHTML=paMic();
-  if(current==='ha')$('view').innerHTML=paHA();
-  if(current==='cascos')$('view').innerHTML=paHead();
-  if(current==='cables')$('view').innerHTML=paCables();
+  if(!hasSearch){
+    if(current==='inicio')$('view').innerHTML=paHomeMarkup();
+    if(current==='sos'){const h=$('view').querySelector('h2');if(h)h.textContent='Ayuda y resolución de problemas';}
+    if(current==='instalar')$('view').innerHTML=paInstall();
+    if(current==='micro')$('view').innerHTML=paMic();
+    if(current==='ha')$('view').innerHTML=paHA();
+    if(current==='cascos')$('view').innerHTML=paHead();
+    if(current==='cables')$('view').innerHTML=paCables();
+  }
   paMarkTerms($('view'));
 };
 function paAboutSources(){
@@ -454,7 +468,7 @@ paInstall=function(){
 let paRecordMode='first';
 function paRecordPage(){
   const tabs='<div class="pa-record-tabs"><button type="button" data-pa-record-mode="first" aria-pressed="'+(paRecordMode==='first')+'">Mi primer pódcast</button><button type="button" data-pa-record-mode="quick" aria-pressed="'+(paRecordMode==='quick')+'">Tareas rápidas</button></div>';
-  const release='<div class="pa-confirmed-local"><strong>Versión de referencia: Audacity 4.0.2.</strong> Es la versión estable publicada por Audacity a 16/12/2026. En el centro se mantiene la aplicación actualizada; si cambia la interfaz, comprueba los nombres en el manual vigente.</div>';
+  const release='<div class="pa-confirmed-local"><strong>Versión de referencia: Audacity 4.0.2.</strong> Es la versión estable consultada el 16/12/2026; Audacity publicó esta versión el 2/11/2026. En el centro se mantiene la aplicación actualizada; si cambia la interfaz, comprueba los nombres en el manual vigente.</div>';
   const diagram='<div class="pa-audacity-diagram"><svg viewBox="0 0 760 190" role="img" aria-label="Esquema didáctico de Audio Setup y una pista mono"><rect x="8" y="8" width="744" height="174" rx="12" fill="#edf4f2" stroke="#bfd3cc"/><rect x="22" y="22" width="716" height="36" rx="6" fill="#173f43"/><text x="38" y="45" fill="#fff" font-size="15">Audio Setup</text><rect x="180" y="28" width="230" height="24" rx="4" fill="#fff"/><text x="190" y="45" fill="#183c3c" font-size="12">Recording Device: USB2.0 Device</text><rect x="422" y="28" width="170" height="24" rx="4" fill="#fff"/><text x="432" y="45" fill="#183c3c" font-size="12">Recording Channels: 1 (Mono)</text><rect x="22" y="72" width="716" height="88" rx="7" fill="#fff" stroke="#bfd3cc"/><rect x="32" y="82" width="115" height="68" rx="4" fill="#dce8e4"/><text x="42" y="108" fill="#173f43" font-size="12">Pista</text><text x="42" y="126" fill="#173f43" font-size="12">mono</text><path d="M160 116 L174 116 184 96 194 136 204 107 214 121 224 88 234 140 244 108 254 118 264 100 274 129 284 92 294 138 304 116 314 116 324 96 334 136 344 108 354 121 364 91 374 138 384 106 394 119 404 97 414 130 424 91 434 139 444 116 454 116 464 96 474 136 484 108 494 120 504 93 514 139 524 107 534 118 544 100 554 128 564 92 574 138 584 116 594 116 604 96 614 136 624 108 634 121 644 90 654 140 664 107 674 118 684 98 694 130 704 94 714 138 724 116" fill="none" stroke="#1b7568" stroke-width="2.4"/><text x="160" y="173" fill="#536c65" font-size="11">Esquema orientativo; no es una captura del programa.</text></svg></div>';
   const first='<section class="pa-record-guide"><h3>1. Selecciona la entrada</h3><p>Abre <strong>Audio Setup</strong>, en la barra superior. En el ordenador del centro, la mesa se ha reconocido como <strong>USB2.0 Device</strong>. Selecciona esa entrada y comprueba que el medidor responde.</p><h3>2. Prepara una pista mono</h3><p>En el estudio, las cuatro voces llegan juntas a una única pista mono. Configura la grabación en <strong>1 (Mono)</strong> si aparece esa opción y crea una pista mono desde <strong>Add track → Mono</strong>. No prepares cuatro pistas independientes.</p>'+diagram+'<h3>3. Haz una prueba</h3><p>Pide a cada participante que hable por turnos y después probad las cuatro voces juntas. Ajusta la señal en la mesa y comprueba que los picos no llegan a 0 dBFS. Como referencia orientativa, busca picos entre −18 y −6 dBFS.</p><h3>4. Graba</h3><p>Pulsa <strong>Record</strong> o la tecla <strong>R</strong>. Hablad con naturalidad, detén la grabación y escucha el resultado. En el centro, la escucha se realiza mediante el retorno USB a la mesa y la salida PHONE hacia el HA400.</p><h3>5. Edita</h3><p>Selecciona el fragmento que quieras corregir. Recorta o corta solo después de comprobar la selección. Usa Deshacer si el resultado no es el esperado y conserva una copia antes de aplicar cambios importantes.</p><h3>6. Guarda el proyecto</h3><p>Pulsa <strong>Ctrl+S</strong> y guarda el proyecto editable en el disco interno del ordenador mientras trabajas. Audacity 4 utiliza el formato <strong>.aup4</strong>. No trabajes directamente desde una memoria USB o una unidad de red.</p><h3>7. Exporta y comprueba</h3><p>Abre <strong>Archivo → Exportar audio</strong> o pulsa <strong>Ctrl+Mayús+E</strong>. Elige exportar todo el proyecto, selecciona MP3 o WAV y conserva el formato mono si el episodio es mono. Escucha el archivo exportado completo.</p></section>';
   const quick=[
@@ -496,6 +510,7 @@ function paSosPage(){
 const paRenderBase043=render;
 render=function(){
   paRenderBase043();
+  if($('search').value.trim()){paMarkTerms($('view'));return;}
   if(current==='grabar')$('view').innerHTML=paRecordPage();
   if(current==='sos')$('view').innerHTML=paSosPage();
   paMarkTerms($('view'));
@@ -512,9 +527,94 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{if(e.target.id==='diag')paDiagStatus=null;},true);
 
 
+
+/* Bloqueo global: compatibilidad de la Depusheng con red nominal de 230 V no acreditada. */
+const PA_SAFETY_GATE=Object.freeze({mainsCompatibilityVerified:false,phantomCompatibilityVerified:false});
+const paSafetyReleased=PA_SAFETY_GATE.mainsCompatibilityVerified&&PA_SAFETY_GATE.phantomCompatibilityVerified;
+const paSafetyBlockText='La compatibilidad eléctrica de la mesa con la red nominal de 230 V no está acreditada. No energices la mesa ni actives phantom +48 V. Solicita una comprobación técnica documentada.';
+
+paInstallSteps[6][1]='BLOQUEADO: no enciendas la mesa ni actives phantom. La compatibilidad eléctrica con la red nominal de 230 V sigue pendiente de acreditación técnica. Este paso no puede completarse desde la guía.';
+paInstallSteps[6][3]='Bloqueado hasta disponer de acreditación técnica de compatibilidad eléctrica.';
+paInstallSteps[7][1]='BLOQUEADO: no inicies una prueba de grabación que requiera energizar la mesa. Primero debe quedar acreditada la compatibilidad eléctrica y completarse la puesta en marcha por una persona responsable.';
+paInstallSteps[7][3]='Pendiente de puesta en marcha técnica autorizada.';
+
+const paInstallSafetyBase=paInstall;
+paInstall=function(){
+ let out=paInstallSafetyBase();
+ if(paInstallIndex>=6&&!paSafetyReleased){
+  out=out.replace('id="pa-install-check"','id="pa-install-check" disabled');
+  out=out.replace('data-pa-install="next"','data-pa-install="next" disabled');
+  out=out.replace('<label><input type="checkbox" id="pa-install-check"','<p class="pa-pending-safety"><strong>Bloqueo de seguridad:</strong> '+paSafetyBlockText+'</p><label><input type="checkbox" id="pa-install-check"');
+ }
+ return out;
+};
+const paPhantomLabSafetyBase=paPhantomLab;
+paPhantomLab=function(){
+ if(paPhantomStep>=1&&!paSafetyReleased){
+  return '<article id="pa-phantom"><h3>Phantom +48 V · bloqueado</h3><p class="pa-stepnumber">Comprobación de seguridad · paso 2 de 4</p><div class="pa-pending-safety"><strong>No se puede continuar.</strong> '+paSafetyBlockText+'</div><p>La simulación no ofrece instrucciones de encendido, activación de +48 V ni prueba mientras falte esta acreditación.</p><div class="pa-actions"><button type="button" data-pa-ph="back">Volver a conexiones</button></div><small>El bloqueo solo podrá retirarse tras una verificación técnica documentada.</small></article>';
+ }
+ return paPhantomLabSafetyBase();
+};
+const paPathLabSafetyBase=paPathLab;
+paPathLab=function(){
+ const html=paPathLabSafetyBase();
+ if(paSafetyReleased)return html;
+ return html.replace('<label><input id="pa-path-power" type="checkbox"> Phantom activado tras comprobaciones</label>','<p class="pa-pending-safety"><strong>Phantom bloqueado.</strong> No se puede representar como activado mientras la compatibilidad eléctrica siga pendiente.</p>');
+};
+paUpdatePath=function(){
+ const mic=Boolean($('pa-path-mic')?.checked),mute=Boolean($('pa-path-mute')?.checked);
+ const power=paSafetyReleased&&Boolean($('pa-path-power')?.checked),ok=mic&&power;
+ for(const [id,val] of [['pa-path-a',mic],['pa-path-b',ok],['pa-path-c',ok&&!mute]])$(id).classList.toggle('on',val);
+ $('pa-path-feedback').textContent=!mic?'Micrófono desconectado.':!paSafetyReleased?'Simulación bloqueada: no actives phantom ni energices la mesa hasta disponer de acreditación técnica.':!power?'La alimentación phantom del SM-10 no está activada en este ejemplo.':mute?'MUTE interrumpe la mezcla en este ejemplo.':'Esquema conceptual. En el centro se ha comprobado el retorno de audio del ordenador por USB y la escucha desde PHONE hacia INPUT del HA400.';
+};
+const paSetupSafetyBase=setup;
+setup=function(){
+ let html=paSetupSafetyBase();
+ html=html.replace('Ecualizador gráfico a 0. Encender solo tras comprobar la compatibilidad de tensión de red. Activar phantom solo tras comprobar compatibilidad.','Ecualizador gráfico a 0. Mantén la mesa apagada y phantom desactivado. No continúes hasta que la compatibilidad eléctrica esté acreditada por un responsable técnico.');
+ if(!paSafetyReleased)html=html.replace('data-setup="3"','data-setup="3" disabled');
+ return html;
+};
+
+const paDiagNoRecord=data.diagnosticos.find(x=>x.titulo==='No graba sonido');
+if(paDiagNoRecord&&paDiagNoRecord.preguntas[1]){
+ paDiagNoRecord.preguntas[1][0]='¿La compatibilidad eléctrica de la mesa está acreditada por un responsable técnico?';
+ paDiagNoRecord.preguntas[1][1]=paSafetyBlockText;
+}
+const paDiagHeadphones=data.diagnosticos.find(x=>x.titulo==='No se oyen auriculares');
+if(paDiagHeadphones&&paDiagHeadphones.preguntas[1])paDiagHeadphones.preguntas[1][1]='Comprueba MUTE, GAIN y la señal de entrada. No actives phantom mientras la compatibilidad eléctrica siga pendiente.';
+const paDiagMic=data.diagnosticos.find(x=>x.titulo==='Un micrófono no funciona');
+if(paDiagMic&&paDiagMic.preguntas[0])paDiagMic.preguntas[0][1]='Compara cable y canal con los equipos apagados. No actives phantom mientras la compatibilidad eléctrica siga pendiente.';
+const paDiagTakstar=data.diagnosticos.find(x=>x.titulo==='Takstar: voz muy baja o con ruido');
+if(paDiagTakstar&&paDiagTakstar.preguntas[2]){
+ paDiagTakstar.preguntas[2][0]='¿El manual confirma que el micrófono admite +48 V y existe acreditación técnica para la mesa?';
+ paDiagTakstar.preguntas[2][1]=paSafetyBlockText;
+}
+const paInc003=data.incidencias.find(x=>x.id==='INC-003');
+if(paInc003)paInc003.contenido='Con la mesa apagada, comprueba XLR, MUTE y canal. No actives phantom mientras la compatibilidad eléctrica no esté acreditada.';
+const paFun009=data.funciones.find(x=>x.id==='FUN-009');
+if(paFun009)paFun009.contenido='Alimentación para micrófonos de condensador compatibles. En esta unidad no debe activarse hasta acreditar la compatibilidad eléctrica de la mesa con la red nominal de 230 V.';
+const paPro003=data.procedimientos.find(x=>x.id==='PRO-003');
+if(paPro003)paPro003.contenido='Puesta en marcha bloqueada. No encender la mesa ni activar phantom +48 V hasta que un responsable técnico documente la compatibilidad de la alimentación indicada en la etiqueta (AC 110–220 V, 50/60 Hz) con la instalación nominal de 230 V.';
+for(const item of (data.glosario||[]))if(String(item.titulo||'').toLowerCase()==='phantom')item.contenido='Alimentación que la mesa puede enviar por XLR a micrófonos compatibles. En esta unidad no se debe activar hasta acreditar la compatibilidad eléctrica de la mesa con la red nominal de 230 V.';
+if(typeof paTermDefs!=='undefined')paTermDefs.phantom='Alimentación que la mesa puede enviar por XLR a micrófonos compatibles. En esta unidad no se debe activar hasta acreditar la compatibilidad eléctrica de la mesa con la red nominal de 230 V.';
+
+
+const PA_PWA_CACHE='podcast-aula-shell-0.4.4-audit-1';
 let paPwaStatus='La instalación requiere HTTPS y un navegador compatible.';
-if('serviceWorker' in navigator && (location.protocol==='https:' || location.hostname==='localhost')){
-  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(()=>{paPwaStatus='Service worker registrado. La caché sin conexión queda disponible tras la primera carga.';const st=$('pa-pwa-status');if(st)st.textContent=paPwaStatus;}).catch(()=>{paPwaStatus='No se ha podido registrar el service worker en esta dirección.';const st=$('pa-pwa-status');if(st)st.textContent=paPwaStatus;});
+if('serviceWorker' in navigator && 'caches' in window && (location.protocol==='https:' || location.hostname==='localhost')){
+ navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(async registration=>{
+  await navigator.serviceWorker.ready;
+  const cache=await caches.open(PA_PWA_CACHE);
+  const required=['index.html','manifest.webmanifest','icon.svg'].map(path=>new URL(path,registration.scope).href);
+  const cached=await Promise.all(required.map(url=>cache.match(url)));
+  paPwaStatus=cached.every(Boolean)
+   ?'Service worker activo y shell principal guardado en caché. La apertura real sin conexión sigue pendiente de prueba.'
+   :'Service worker activo, pero la caché inicial aún no está completa. Mantén la conexión y vuelve a cargar la aplicación.';
+  const status=$('pa-pwa-status');if(status)status.textContent=paPwaStatus;
+ }).catch(()=>{
+  paPwaStatus='No se ha podido registrar o preparar la caché del service worker en esta dirección.';
+  const status=$('pa-pwa-status');if(status)status.textContent=paPwaStatus;
+ });
 }
 
 render();</script></body></html>
