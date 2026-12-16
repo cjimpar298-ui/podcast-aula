@@ -115,7 +115,7 @@ const PA_PHOTOS={"mesa":"data:image/webp;base64,UklGRkoNAgBXRUJQVlA4ID4NAgCwGQed
 /* Podcast Aula 0.4.2-dev · documentación fotográfica del 16/12/2026 */
 const paVer='0.4.2-dev', paDate='16/12/2026';
 const paDoc='Documentado: fotografías del equipo del centro, '+paDate;
-const paMicDoc='Documentado: manual impreso Takstar SM-10, pp. 2–7';
+const paMicDoc='Documentado: embalaje Takstar SM-10 y manual de uso';
 const paEqNames=['63 Hz','150 Hz','400 Hz','1 kHz','2,5 kHz','6,4 kHz','15 kHz'];
 for(let i=28;i<35;i++)Object.assign(mixer[i],{titulo:paEqNames[i-28],estado:paDoc,pendiente:'Frecuencia y escala ±12 dB verificadas en la serigrafía. Ruta de aplicación USB/PHONE aún pendiente de prueba.'});
 Object.assign(mixer[29],{contenido:'150 Hz: influye en el cuerpo y los graves de la voz.'});Object.assign(mixer[34],{contenido:'15 kHz: modifica la zona más alta de los agudos.'});
@@ -408,5 +408,17 @@ document.addEventListener('click',e=>{
   const practice=e.target.closest('[data-pa-practice]');
   if(practice){const key=practice.dataset.paPractice;const id=key==='gain'?'pa-lab-gain':key==='pan'?'pa-lab-pan':'pa-lab-eq';if(current!=='funciones')go('funciones');setTimeout(()=>document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'}),80);}
 },true);
+
+
+// Bloqueo explícito: la compatibilidad eléctrica de la mesa sigue sin acreditarse.
+const paInstallBaseSafety042=paInstall;
+paInstall=function(){
+  let out=paInstallBaseSafety042();
+  if(paInstallIndex===4){
+    out=out.replace('id="pa-install-check"','id="pa-install-check" disabled');
+    out=out.replace('</p><label><input type="checkbox" id="pa-install-check"','</p><p class="pa-pending-safety"><strong>No continúes:</strong> la etiqueta de la mesa indica AC 110–220 V y no hay acreditación suficiente para la red nominal de 230 V. Este paso no se puede marcar como completado desde la guía.</p><label><input type="checkbox" id="pa-install-check"');
+  }
+  return out;
+};
 
 render();</script></body></html>
