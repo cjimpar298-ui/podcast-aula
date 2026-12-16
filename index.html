@@ -116,8 +116,7 @@ const PA_PHOTOS={"mesa":"data:image/webp;base64,UklGRkoNAgBXRUJQVlA4ID4NAgCwGQed
 const paVer='0.4.2-dev', paDate='16/12/2026';
 const paDoc='Documentado: fotografías del equipo del centro, '+paDate;
 const paMicDoc='Documentado: manual impreso Takstar SM-10, pp. 2–7';
-const paHeadDoc='Documentado: embalaje y fotografías Superlux HD671';
-const paEqNames=['63 Hz','150 Hz','400 Hz','1 kHz','2,5 kHz','6,4 kHz','15 kHz'];
+const const paEqNames=['63 Hz','150 Hz','400 Hz','1 kHz','2,5 kHz','6,4 kHz','15 kHz'];
 for(let i=28;i<35;i++)Object.assign(mixer[i],{titulo:paEqNames[i-28],estado:paDoc,pendiente:'Frecuencia y escala ±12 dB verificadas en la serigrafía. Ruta de aplicación USB/PHONE aún pendiente de prueba.'});
 Object.assign(mixer[29],{contenido:'150 Hz: influye en el cuerpo y los graves de la voz.'});Object.assign(mixer[34],{contenido:'15 kHz: modifica la zona más alta de los agudos.'});
 Object.assign(mixer[21],{contenido:'USB OTG tipo A hembra, marcado USB INTERFACE. Se comunicó una grabación local con USB2.0 Device.',precaucion:'No usar un cable A–A convencional ni recomendar su compra sin confirmación expresa del fabricante para esta variante.',pendiente:'Cable autorizado, canales, retorno y rutas de señal.'});
@@ -207,7 +206,6 @@ document.addEventListener('change',e=>{if(e.target.id==='pa-install-check'){paIn
 // 0.4.2-dev · inicio aprobado, ayuda contextual y validación local
 delete sections.seguridad; delete sections.glosario; delete sections.fuentes; delete sections.validaciones; delete sections.laboratorio;
 sections.sos='Ayuda';
-paMicDoc='Documentado: embalaje Takstar SM-10 y manual de uso';
 paHeadDoc='Documentado: embalaje y fotografías Superlux HD671';
 
 // Especificaciones de los equipos: prioridad a etiquetas y embalajes de las unidades del centro.
@@ -250,7 +248,7 @@ const paHABase042=paHA;
 paHA=function(){
   return paHABase042()
     .replace('La ruta real desde PHONE de la Depusheng se debe comprobar.','En el centro, la salida PHONE de la Depusheng alimenta la entrada INPUT del HA400. Esta ruta está comprobada localmente.')
-    .replace('una mezcla de escucha estéreo, cuatro volúmenes independientes.','una mezcla de escucha estéreo, cuatro volúmenes independientes. La salida PHONE de la mesa alimenta INPUT del HA400 en el estudio.');
+    .replace('Una mezcla de escucha estéreo, cuatro volúmenes independientes.','Una mezcla de escucha estéreo, cuatro volúmenes independientes. La salida PHONE de la mesa alimenta INPUT del HA400 en el estudio.');
 };
 const paCablesBase042=paCables;
 paCables=function(){
