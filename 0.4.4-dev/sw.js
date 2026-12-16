@@ -1,4 +1,4 @@
-const CACHE_NAME='podcast-aula-shell-0.4.4-audit-1';
+const CACHE_NAME='podcast-aula-shell-0.4.4-audit-2';
 const BASE=self.registration.scope;
 const INDEX_URL=new URL('index.html',BASE).href;
 const CORE=[

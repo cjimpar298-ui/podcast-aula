@@ -5,7 +5,7 @@ Esta rama contiene únicamente los archivos estáticos preparados para GitHub Pa
 | Versión | Estado | Origen | Commit de origen |
 |---|---|---|---|
 | 0.3.1 | Estable | `main` | `bb77ef1de8e1949f803bc070a9e21abfb4dc3c43` |
-| 0.4.4-dev | Candidata en pruebas | `desarrollo-0.4.0-dev` | `e3189227d2cc9dbcd8852f75bdbc26ba9ed734a8` |
+| 0.4.4-dev | Candidata en pruebas | `desarrollo-0.4.0-dev` | `69f0bb256543bba7f97b10e95f08ec0cd45ac65d` |
 
 ## Rutas publicadas
 
