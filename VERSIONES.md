@@ -112,3 +112,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `bf07735efeaf74ac88e6e7ce16af7e5286172a18`.
 - Nueve tareas de Audacity 3 y 4, 14 capturas reales de la serie 3.x con atribución CC BY 3.0, esquemas para 4. Recursos locales en caché. Pruebas simuladas correctas, Safari y versión del centro pendientes.
 - Ruta `/0.4.17-dev/`. Versiones anteriores conservadas.
+
+## 0.4.18-dev · 17/12/2026
+
+- Origen: `0b73ba0e11710d80e331ef6e9b69211b76ffc51d`.
+- Icono Audacity 4 aportado por la usuaria, optimizado y local; identificación visual en inicio, grabación y selector. Capturas y diagramas conservados. Pruebas simuladas correctas, Safari real pendiente.
+- Ruta `/0.4.18-dev/`. Versiones anteriores conservadas.
