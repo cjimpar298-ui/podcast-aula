@@ -136,3 +136,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `06ce621a73036f403da42eee17bd904de0fcc04d`.
 - Asistente de instalación: elimina aviso largo y bloqueo de navegación; ocho pasos de aprendizaje con nota breve de seguridad física. Acreditación eléctrica no modificada. Pruebas simuladas correctas, Safari real pendiente.
 - Ruta `/0.4.21-dev/`. Versiones anteriores conservadas.
+
+## 0.4.22-dev · 17/12/2026
+
+- Origen: `1d4feed02af4dea10402bfb0a97c9c7510422da4`.
+- Retira la nota sobre el responsable del centro del paso de alimentación; simplifica ayudas relacionadas. Compatibilidad local comunicada por la docente, no certificación independiente. Pruebas simuladas correctas, Safari real pendiente.
+- Ruta `/0.4.22-dev/`. Versiones anteriores conservadas.
