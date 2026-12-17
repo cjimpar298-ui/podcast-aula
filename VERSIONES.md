@@ -100,3 +100,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `b49154c554214a4821c94bb2f1f589adbe6e1204`.
 - HA400: mismo recorte de presentación en mapa interactivo, 11 zonas recalibradas y selección comprobada en simulación. Vista de conexiones conservada. Safari real pendiente.
 - Ruta `/0.4.15-dev/`, caché independiente y versiones anteriores conservadas.
+
+## 0.4.16-dev · 17/12/2026
+
+- Origen: `5f8299228c830120ec81d8488f8b4839ca65f293`.
+- Audacity: nueve tareas detalladas, nueve ilustraciones SVG originales, comprobaciones y ayuda. Ruta guiada y consulta rápida. Capturas oficiales no descargadas; enlaces al manual. Versión instalada pendiente de comprobar.
+- Ruta `/0.4.16-dev/`, caché independiente, pruebas simuladas correctas, Safari real pendiente; versiones anteriores conservadas.
