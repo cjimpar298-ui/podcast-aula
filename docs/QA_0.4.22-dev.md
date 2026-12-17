@@ -1,0 +1,3 @@
+# Podcast Aula 0.4.22-dev · Alimentación · 17/12/2026
+
+Se elimina por completo la nota de consulta al responsable del centro en el paso de alimentación. Se simplifican ayudas relacionadas y precauciones habituales. La docente comunica expresamente que la mesa es compatible con la tensión eléctrica del estudio; se registra como información comunicada, sin convertirla en certificación independiente ni modificar PA_SAFETY_GATE. Se conservan las comprobaciones técnicas separadas. Ocho pantallas de aprendizaje, paso 5 sin nota ni bloqueo, cableado conservado: pruebas de generación simuladas correctas. Safari real pendiente.
