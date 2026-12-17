@@ -87,3 +87,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Recortes informativos de los WebP originales; no se necesita importación para verlos. Fotos de catálogo aún privadas, permisos pendientes.
 - 17 ayudas visuales, cuatro tarjetas de controles en paso 3, redacción simplificada de pasos 2 y 3.
 - Ruta `/0.4.13-dev/`, caché independiente, coordenadas originales conservadas. Pruebas simuladas correctas; Safari real y verificación visual de máscaras pendientes.
+
+## 0.4.14-dev · 17/12/2026
+
+- Origen: `88a9e3e04cb18e2d3f31742289a279e0551a1fa0`.
+- Recalibración manual de cinco controles básicos y MIC; 49 fichas y 130 regiones verificadas estructuralmente.
+- 18 botones, ocho prácticas, regreso a la ficha y esquema XLR de ambos extremos. Revisión de recortes y caché simulada de 14 recursos.
+- Ruta `/0.4.14-dev/`; Safari real, modo avión y revisión visual final pendientes. Versiones anteriores conservadas.
