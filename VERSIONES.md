@@ -57,3 +57,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ruta `/0.4.9-dev/`, caché independiente y 11 fotografías reales locales.
 - Imágenes de catálogo no publicadas; importación privada opcional. Pruebas simuladas correctas; Safari real y permisos pendientes.
 - Todas las versiones anteriores conservadas.
+
+## 0.4.10-dev · 17/12/2026
+
+- Origen: `3bae1d654ca35c412814e3234e00556684ddc3f5`.
+- Recorrido inicial en seis etapas, seis retos, nueve controles básicos y acceso a los restantes.
+- Simulaciones phantom y señal habilitadas; comprobaciones físicas pendientes sin cambios.
+- Ruta `/0.4.10-dev/`, caché independiente, 11 WebP locales y galería privada opcional.
+- Pruebas simuladas correctas. Validación Safari real, permisos de fotos y puesta en marcha física pendientes.
+- Versiones anteriores conservadas.
