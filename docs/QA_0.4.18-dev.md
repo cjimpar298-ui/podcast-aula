@@ -1,0 +1,3 @@
+# Podcast Aula · 0.4.18-dev
+
+Icono de Audacity 4 facilitado por la usuaria (17/12/2026). Derivado PNG 96×96 con transparencia, optimizado desde WebP aportado; se usa únicamente para identificar Audacity en acceso de inicio, cabecera de grabación y selector de versión 4. No implica afiliación ni se modifica el logotipo de Podcast Aula. Procedencia original y condiciones de uso del distintivo no verificadas documentalmente. Archivo local añadido a la caché. Se conservan 14 capturas y nueve diagramas. Pruebas de generación HTML y compilación correctas; inspección Safari y modo avión reales pendientes.
