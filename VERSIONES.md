@@ -26,3 +26,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Galería del equipamiento y consolidación editorial.
 - Ruta `/0.4.5-dev/` con manifiesto y caché propios.
 - Se conservan las versiones 0.3.1 y 0.4.4-dev.
+
+
+## 0.4.6-dev · 17/12/2026
+
+- Origen: `972e00ffbd9bdbd60276bc0b0bb3a27e33170293`.
+- Fotografías de catálogo enlazadas, fichas oficiales y revisión editorial.
+- Ruta `/0.4.6-dev/` con manifiesto y caché propios.
+- Se conservan 0.3.1, 0.4.4-dev y 0.4.5-dev.
