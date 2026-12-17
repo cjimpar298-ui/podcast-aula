@@ -49,3 +49,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Máscara no destructiva de la mesa sobre la fotografía WebP original; coordenadas conservadas.
 - Ruta `/0.4.8-dev/` y caché independiente.
 - Pruebas simuladas correctas, validación visual y Safari pendientes. Versiones anteriores conservadas.
+
+## 0.4.9-dev · 17/12/2026
+
+- Origen: `4e215a487ea6a7940872b9a1b7ef996b55b503e5`.
+- Inicio guiado, mesa adaptable, 49 fichas revisadas, cuatro retos y galería privada opcional.
+- Ruta `/0.4.9-dev/`, caché independiente y 11 fotografías reales locales.
+- Imágenes de catálogo no publicadas; importación privada opcional. Pruebas simuladas correctas; Safari real y permisos pendientes.
+- Todas las versiones anteriores conservadas.
