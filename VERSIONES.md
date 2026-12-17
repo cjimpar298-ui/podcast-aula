@@ -148,3 +148,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `b2cc993c11b4ac2f94ec0df82d855fce57f48ab6`.
 - Cable de escucha TRS macho a macho de 6,35 mm confirmado; soporte del paquete visual actualizado. Las ilustraciones generadas no están publicadas. Pruebas simuladas correctas, Safari real pendiente.
 - Ruta `/0.4.23-dev/`. Versiones anteriores conservadas.
+
+
+## 0.4.24-dev · 17/12/2026
+
+- Origen: `ac20535092d83f2031fab3b5e093ed548e02af13`.
+- Cuatro WebP de referencia incorporados al cableado, con caché independiente.
+- Ruta `/0.4.24-dev/`. Versiones anteriores conservadas.
+- Validación visual y Safari pendientes.
