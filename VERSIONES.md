@@ -130,3 +130,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `9fb06332ec7577dd18d534e3ae7b1c3b586b2451`.
 - Corrige colisión del atributo data-result con el manejador global, avance del reto y retroceso. Importación privada visible al principio con contador 0–4. Texto USB simplificado. Pruebas de eventos simuladas correctas, Safari real pendiente.
 - Ruta `/0.4.20-dev/`. Versiones anteriores conservadas.
+
+## 0.4.21-dev · 17/12/2026
+
+- Origen: `06ce621a73036f403da42eee17bd904de0fcc04d`.
+- Asistente de instalación: elimina aviso largo y bloqueo de navegación; ocho pasos de aprendizaje con nota breve de seguridad física. Acreditación eléctrica no modificada. Pruebas simuladas correctas, Safari real pendiente.
+- Ruta `/0.4.21-dev/`. Versiones anteriores conservadas.
