@@ -142,3 +142,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `1d4feed02af4dea10402bfb0a97c9c7510422da4`.
 - Retira la nota sobre el responsable del centro del paso de alimentación; simplifica ayudas relacionadas. Compatibilidad local comunicada por la docente, no certificación independiente. Pruebas simuladas correctas, Safari real pendiente.
 - Ruta `/0.4.22-dev/`. Versiones anteriores conservadas.
+
+## 0.4.23-dev · 17/12/2026
+
+- Origen: `b2cc993c11b4ac2f94ec0df82d855fce57f48ab6`.
+- Cable de escucha TRS macho a macho de 6,35 mm confirmado; soporte del paquete visual actualizado. Las ilustraciones generadas no están publicadas. Pruebas simuladas correctas, Safari real pendiente.
+- Ruta `/0.4.23-dev/`. Versiones anteriores conservadas.
