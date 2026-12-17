@@ -66,3 +66,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ruta `/0.4.10-dev/`, caché independiente, 11 WebP locales y galería privada opcional.
 - Pruebas simuladas correctas. Validación Safari real, permisos de fotos y puesta en marcha física pendientes.
 - Versiones anteriores conservadas.
+
+## 0.4.11-dev · 17/12/2026
+
+- Origen: `c9481a6c839214f1a462b6c77d7f45f79e3f27f4`.
+- Reto táctil XLR/LINE, respuesta visual, corrección de progreso y resumen final.
+- Ruta `/0.4.11-dev/`, caché independiente y fotografías locales conservadas.
+- Pruebas simuladas correctas. Safari real, modo avión y permisos de las fotografías pendientes. Versiones anteriores conservadas.
