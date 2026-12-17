@@ -118,3 +118,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `0b73ba0e11710d80e331ef6e9b69211b76ffc51d`.
 - Icono Audacity 4 aportado por la usuaria, optimizado y local; identificación visual en inicio, grabación y selector. Capturas y diagramas conservados. Pruebas simuladas correctas, Safari real pendiente.
 - Ruta `/0.4.18-dev/`. Versiones anteriores conservadas.
+
+## 0.4.19-dev · 17/12/2026
+
+- Origen: `23651931930c66c2dab0a29e8aad6e2d6dc0dd92`.
+- Cableado XLR/TRS/USB reorganizado, panel HA400 interactivo, seis preguntas visuales al final, modales ampliados. USB-A a USB-A funcional en el montaje comunicado por la docente. Referencias de catálogo mediante importación privada hasta acreditar autorización.
+- Ruta `/0.4.19-dev/`. Pruebas simuladas correctas, Safari y modo avión pendientes. Versiones anteriores conservadas.
