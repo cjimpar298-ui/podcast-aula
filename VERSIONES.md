@@ -124,3 +124,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `23651931930c66c2dab0a29e8aad6e2d6dc0dd92`.
 - Cableado XLR/TRS/USB reorganizado, panel HA400 interactivo, seis preguntas visuales al final, modales ampliados. USB-A a USB-A funcional en el montaje comunicado por la docente. Referencias de catálogo mediante importación privada hasta acreditar autorización.
 - Ruta `/0.4.19-dev/`. Pruebas simuladas correctas, Safari y modo avión pendientes. Versiones anteriores conservadas.
+
+## 0.4.20-dev · 17/12/2026
+
+- Origen: `9fb06332ec7577dd18d534e3ae7b1c3b586b2451`.
+- Corrige colisión del atributo data-result con el manejador global, avance del reto y retroceso. Importación privada visible al principio con contador 0–4. Texto USB simplificado. Pruebas de eventos simuladas correctas, Safari real pendiente.
+- Ruta `/0.4.20-dev/`. Versiones anteriores conservadas.
