@@ -156,3 +156,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Cuatro WebP de referencia incorporados al cableado, con caché independiente.
 - Ruta `/0.4.24-dev/`. Versiones anteriores conservadas.
 - Validación visual y Safari pendientes.
+
+
+## 0.4.25-dev · 17/12/2026
+
+- Origen: `1a774380f4c9b94ac31930cbbb1f89256dc8f59d`.
+- Secuencias visuales de los pasos 3, 4, 6, 7 y 8; finalización y repaso.
+- Ruta `/0.4.25-dev/`. Versiones anteriores conservadas.
+- Validación visual, funcional y Safari pendientes.
