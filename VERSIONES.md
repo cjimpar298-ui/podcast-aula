@@ -34,3 +34,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Fotografías de catálogo enlazadas, fichas oficiales y revisión editorial.
 - Ruta `/0.4.6-dev/` con manifiesto y caché propios.
 - Se conservan 0.3.1, 0.4.4-dev y 0.4.5-dev.
+
+## 0.4.7-dev · 17/12/2026
+
+- Origen: `5c81669f5dac36401e147ca1ecb10c7af9dc073c`.
+- 11 fotografías WebP locales, sin recodificación; retirada de imágenes externas de catálogo.
+- Ruta `/0.4.7-dev/`, con caché de 14 recursos y manifiesto propios.
+- Validación simulada correcta; comprobación en Safari y autorización documental pendientes.
+- Se conservan las versiones 0.3.1, 0.4.4-dev, 0.4.5-dev y 0.4.6-dev.

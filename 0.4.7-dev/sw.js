@@ -1,0 +1,37 @@
+const CACHE_NAME='podcast-aula-047-shell-1';
+const BASE=self.registration.scope;
+const INDEX_URL=new URL('index.html',BASE).href;
+const CORE=['index.html','manifest.webmanifest','icon.svg',"assets/images/mesa.webp","assets/images/trasera.webp","assets/images/micro.webp","assets/images/frente.webp","assets/images/ha.webp","assets/images/ha_jacks.webp","assets/images/cascos.webp","assets/images/jack.webp","assets/images/usb.webp","assets/images/efectos.webp","assets/images/xlr.webp"].map(path=>new URL(path,BASE).href);
+self.addEventListener('install',event=>{
+  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
+});
+self.addEventListener('activate',event=>{
+  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('podcast-aula-047-shell-')&&key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));
+});
+self.addEventListener('fetch',event=>{
+  const request=event.request;
+  if(request.method!=='GET')return;
+  const url=new URL(request.url);
+  if(url.origin!==self.location.origin||!url.href.startsWith(BASE))return;
+  if(request.mode==='navigate'){
+    const networkResponse=fetch(request);
+    event.waitUntil(networkResponse.then(response=>{
+      if(!response.ok)return;
+      const copy=response.clone();
+      return caches.open(CACHE_NAME).then(cache=>cache.put(INDEX_URL,copy));
+    }).catch(()=>{}));
+    event.respondWith(networkResponse.catch(async()=>{
+      const cache=await caches.open(CACHE_NAME);
+      return (await cache.match(INDEX_URL))||new Response('Podcast Aula no está disponible sin conexión. Abre primero la aplicación con conexión.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
+    }));
+    return;
+  }
+  if(!CORE.includes(url.href))return;
+  event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
+    const cached=await cache.match(url.href);
+    if(cached)return cached;
+    const response=await fetch(request);
+    if(response.ok)await cache.put(url.href,response.clone());
+    return response;
+  }));
+});
