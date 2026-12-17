@@ -80,3 +80,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Revisión didáctica del paso 2, pie de foto y reto XLR; pista opcional.
 - Foto nueva de otro micrófono solo como referencia privada opcional, sin publicación pública.
 - Ruta `/0.4.12-dev/`, caché independiente, pruebas simuladas correctas. Safari real y permisos pendientes. Versiones anteriores conservadas.
+
+## 0.4.13-dev · 17/12/2026
+
+- Origen: `54281b5d0f78ba996fec44f1a40dd16af428da0c`.
+- Recortes informativos de los WebP originales; no se necesita importación para verlos. Fotos de catálogo aún privadas, permisos pendientes.
+- 17 ayudas visuales, cuatro tarjetas de controles en paso 3, redacción simplificada de pasos 2 y 3.
+- Ruta `/0.4.13-dev/`, caché independiente, coordenadas originales conservadas. Pruebas simuladas correctas; Safari real y verificación visual de máscaras pendientes.
