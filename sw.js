@@ -1,4 +1,4 @@
-const CACHE_NAME='podcast-aula-045-shell-1';
+const CACHE_NAME='podcast-aula-046-shell-1';
 const BASE=self.registration.scope;
 const INDEX_URL=new URL('index.html',BASE).href;
 const CORE=[
@@ -19,7 +19,7 @@ self.addEventListener('activate',event=>{
   event.waitUntil(
     caches.keys()
       .then(keys=>Promise.all(
-        keys.filter(key=>key.startsWith('podcast-aula-045-shell-')&&key!==CACHE_NAME)
+        keys.filter(key=>key.startsWith('podcast-aula-046-shell-')&&key!==CACHE_NAME)
           .map(key=>caches.delete(key))
       ))
       .then(()=>self.clients.claim())
