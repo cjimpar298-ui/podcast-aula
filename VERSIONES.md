@@ -73,3 +73,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Reto táctil XLR/LINE, respuesta visual, corrección de progreso y resumen final.
 - Ruta `/0.4.11-dev/`, caché independiente y fotografías locales conservadas.
 - Pruebas simuladas correctas. Safari real, modo avión y permisos de las fotografías pendientes. Versiones anteriores conservadas.
+
+## 0.4.12-dev · 17/12/2026
+
+- Origen: `8c20b92ea6077d2c3b96645f4398a743368ac0ca`.
+- Revisión didáctica del paso 2, pie de foto y reto XLR; pista opcional.
+- Foto nueva de otro micrófono solo como referencia privada opcional, sin publicación pública.
+- Ruta `/0.4.12-dev/`, caché independiente, pruebas simuladas correctas. Safari real y permisos pendientes. Versiones anteriores conservadas.
