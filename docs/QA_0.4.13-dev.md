@@ -9,3 +9,5 @@
 
 ## Pruebas y limitaciones
 Compilación JS y manifiesto válidos; generación de 11 pantallas, seis etapas y 49 fichas en DOM simulado. Verificación estructural de recortes, galería, tarjetas, ventanas de ayuda y resaltado de 5 controles básicos; 17 ayudas visuales comprobadas por generación HTML; igualdad de rectángulos y datos de partes; bloqueo físico conservado. Las máscaras se han definido manualmente a partir de las fotos reales; es necesaria inspección visual de los bordes. Safari/WebKit real no disponible en el entorno; no se ha podido comprobar el aspecto, interacción, persistencia, zoom ni modo avión en navegador real. En particular comprobar SVG href y clipPath, recortes en distintas anchuras, modales y cierre. No se ha certificado compatibilidad eléctrica ni autorización de las fotos de catálogo.
+
+- Ajuste adicional: títulos de las tarjetas de ayuda sin concatenar su descripción, y conservación de la referencia XLR privada opcional del paso 2. Compilación correcta.
