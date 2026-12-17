@@ -42,3 +42,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ruta `/0.4.7-dev/`, con caché de 14 recursos y manifiesto propios.
 - Validación simulada correcta; comprobación en Safari y autorización documental pendientes.
 - Se conservan las versiones 0.3.1, 0.4.4-dev, 0.4.5-dev y 0.4.6-dev.
+
+## 0.4.8-dev · 17/12/2026
+
+- Origen: `5a17a73500a63c7a1ad171730faeef89492852ae`.
+- Máscara no destructiva de la mesa sobre la fotografía WebP original; coordenadas conservadas.
+- Ruta `/0.4.8-dev/` y caché independiente.
+- Pruebas simuladas correctas, validación visual y Safari pendientes. Versiones anteriores conservadas.
