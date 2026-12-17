@@ -94,3 +94,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Recalibración manual de cinco controles básicos y MIC; 49 fichas y 130 regiones verificadas estructuralmente.
 - 18 botones, ocho prácticas, regreso a la ficha y esquema XLR de ambos extremos. Revisión de recortes y caché simulada de 14 recursos.
 - Ruta `/0.4.14-dev/`; Safari real, modo avión y revisión visual final pendientes. Versiones anteriores conservadas.
+
+## 0.4.15-dev · 17/12/2026
+
+- Origen: `b49154c554214a4821c94bb2f1f589adbe6e1204`.
+- HA400: mismo recorte de presentación en mapa interactivo, 11 zonas recalibradas y selección comprobada en simulación. Vista de conexiones conservada. Safari real pendiente.
+- Ruta `/0.4.15-dev/`, caché independiente y versiones anteriores conservadas.
