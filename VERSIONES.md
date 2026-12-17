@@ -106,3 +106,9 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `5f8299228c830120ec81d8488f8b4839ca65f293`.
 - Audacity: nueve tareas detalladas, nueve ilustraciones SVG originales, comprobaciones y ayuda. Ruta guiada y consulta rápida. Capturas oficiales no descargadas; enlaces al manual. Versión instalada pendiente de comprobar.
 - Ruta `/0.4.16-dev/`, caché independiente, pruebas simuladas correctas, Safari real pendiente; versiones anteriores conservadas.
+
+## 0.4.17-dev · 17/12/2026
+
+- Origen: `bf07735efeaf74ac88e6e7ce16af7e5286172a18`.
+- Nueve tareas de Audacity 3 y 4, 14 capturas reales de la serie 3.x con atribución CC BY 3.0, esquemas para 4. Recursos locales en caché. Pruebas simuladas correctas, Safari y versión del centro pendientes.
+- Ruta `/0.4.17-dev/`. Versiones anteriores conservadas.
