@@ -10,3 +10,7 @@
 
 ## Pruebas
 Compilación de ambos scripts y análisis de manifiesto, generación simulada de 11 pantallas y seis pasos. Inventario de 49 controles, 130 zonas rectangulares, comprobación de recuento de regiones recalibradas y 18 botones de fichas con destino válido. Ocho prácticas comprobadas mediante estados iniciales, acierto, reinicio y retorno simulado; retorno a ayuda comprobado. No se ha certificado el centrado de todos los 49 controles píxel a píxel ni la interacción en Safari real. Revisión de presentación, pulsaciones reales, foco, navegación y modo avión requieren prueba en navegador/dispositivo. 
+
+## Revisión adicional
+- Se inspeccionaron los tres WebP originales de micrófono, HA400 y auriculares; se ajustó el contorno de los auriculares para reducir la mano visible y se conservó el recorte del HA400. No se regeneran píxeles. La vista final debe revisarse visualmente.
+- Se comprobaron los 18 botones, incluidos HI, MID, LOW, siete bandas gráficas y MAIN L/R: cada práctica indica el control seleccionado. Los 130 rectángulos tienen dimensiones positivas y quedan dentro de su fotografía. Simulación del service worker: 14 recursos precargados, navegación y foto desde caché al simular ausencia de red. No equivale a modo avión real ni a pruebas en Safari.

@@ -1234,7 +1234,7 @@ const PA_CAL0414={
  4:[[184,209],[257,210],[332,211],[405,213],[478,214],[550,215],[618,216],[687,217]].map(([x,y])=>[x-24,y-25,48,50]),
  11:[[202,568],[276,567],[350,566],[424,565],[495,564],[566,563],[635,562],[705,562]].map(([x,y])=>[x-12,y-10,24,20]),
  12:[[206,599],[280,597],[354,596],[427,595],[498,594],[568,593],[638,591],[709,590]].map(([x,y])=>[x-8,y-8,16,16]),
- 13:[[171,600,782],[247,599,778],[322,598,776],[396,597,774],[468,595,772],[541,594,770],[613,583,769],[684,582,767]].map(([x,y,b])=>[x-27,y,54,b-y]),
+ 13:[[171,600,782],[247,599,778],[322,598,776],[396,597,774],[468,595,772],[541,594,770],[613,583,769],[684,582,767]].map(([x,y,b])=>[x-24,y,48,b-y]),
  38:[[955,454,29,25]]
 };
 const paRectsBase0414=paFrontRects;
@@ -1264,7 +1264,7 @@ const paFichaBase0414=ficha;
 ficha=function(r){
  let out=paFichaBase0414(r),k=PA_PRACTICE_BY_CONTROL0414[mixer.indexOf(r)];
  if(!k)return out;
- const button='<button type="button" class="pa-practice-link" data-pa-practice="'+k+'">'+esc(PA_BASIC_TEXT0414[k]?.button||'Practicar '+r.titulo)+'</button>';
+ const button='<button type="button" class="pa-practice-link" data-pa-practice="'+k+'" data-pa-practice-control="'+mixer.indexOf(r)+'">'+esc(PA_BASIC_TEXT0414[k]?.button||'Practicar '+r.titulo)+'</button>';
  if(out.includes('data-pa-practice='))out=out.replace(/<button[^>]*data-pa-practice="[^"]+"[^>]*>[\s\S]*?<\/button>/,button);
  else out=out.replace('<div class="pa-mini-block"><strong>Evita este error</strong>',button+'<div class="pa-mini-block"><strong>Evita este error</strong>');
  return out;
@@ -1345,5 +1345,40 @@ function paReturnPractice0414(){
 document.addEventListener('input',e=>{const k=e.target.dataset?.paPracticeField;if(!k||!(k in paPracticeState0414))return;paPracticeState0414[k]=e.target.type==='checkbox'?e.target.checked:+e.target.value;paUpdatePractice0414();});
 document.addEventListener('click',e=>{if(e.target.closest('[data-pa-practice-reset]'))paResetPractice0414();if(e.target.closest('[data-pa-practice-close]'))$('pa-practice-dialog').close();});
 $('pa-practice-dialog').addEventListener('close',paReturnPractice0414);
+
+
+/* Ajustes de presentación y prácticas avanzadas. */
+PA_CLEAN0413.cascos.path='M91 48 Q97 34 119 35 L142 38 Q160 35 180 25 Q203 15 219 27 L230 38 L232 54 Q252 100 281 218 Q337 225 379 252 Q428 286 440 351 Q450 409 431 476 Q458 490 470 532 Q487 570 459 599 L411 636 Q428 662 395 684 Q377 694 350 700 L270 700 264 681 Q205 690 176 674 Q153 667 159 643 L176 619 Q128 619 91 597 Q40 563 32 508 Q25 469 37 425 Q45 341 95 284 Q120 262 132 253 Q108 205 95 153 Q83 112 99 85Z M212 61 L219 53 Q248 113 271 220 L219 220 Q209 153 212 61Z';
+let paPracticeControl0414=null;
+const paOpenPracticeBase0414=paOpenPractice0414;
+paOpenPractice0414=function(key,origin){
+ const n=origin?.dataset?.paPracticeControl;
+ paPracticeControl0414=n!==undefined&&n!==''&&Number.isInteger(+n)?+n:null;
+ paOpenPracticeBase0414(key,origin);
+ if(!PA_TASK0414[key])return;
+ if(key==='eq'&&paPracticeControl0414!==null){
+  const name=mixer[paPracticeControl0414].titulo;
+  $('pa-practice-title').textContent='Practica '+name;
+  $('pa-practice-prompt').textContent='En este ejemplo, la banda '+name+' se ha aumentado. Devuélvela al ajuste neutro (0) y observa el resultado.';
+ }
+ if(key==='main'&&paPracticeControl0414!==null){
+  const name=mixer[paPracticeControl0414].titulo;
+  $('pa-practice-title').textContent='Practica '+name;
+  $('pa-practice-prompt').textContent='El nivel '+name+' está más bajo. Equilibra los dos niveles principales en este ejemplo.';
+ }
+};
+const paPracticeMarkupBase0414=paPracticeMarkup0414;
+paPracticeMarkup0414=function(){
+ let out=paPracticeMarkupBase0414();
+ if(paPracticeKey0414==='eq'&&paPracticeControl0414!==null)out=out.replace('HI (dB simulados)',esc(mixer[paPracticeControl0414].titulo)+' (dB simulados)');
+ if(paPracticeKey0414==='main'&&paPracticeControl0414===45)out=out.replace(/MAIN [LR]/g,v=>v==='MAIN L'?'MAIN R':'MAIN L');
+ return out;
+};
+const paPracticeResultBase0414=paPracticeResult0414;
+paPracticeResult0414=function(key,s){
+ const result=paPracticeResultBase0414(key,s);
+ if(key==='eq'&&paPracticeControl0414!==null)result[1]=result[1].replace('HI',mixer[paPracticeControl0414].titulo);
+ return result;
+};
 
 render();</script></body></html>
