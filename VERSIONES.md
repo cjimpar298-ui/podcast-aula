@@ -180,3 +180,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Acerca de: documentación agrupada, cierre accesible y comprobación de caché corregida.
 - Ruta `/0.4.27-dev/`. Versiones anteriores conservadas.
 - Pendiente validación visual y offline en Safari.
+
+
+## 0.4.28-dev · 19/12/2026
+
+- Origen: `a3fd0b9424a4fc7827d78420759ab135de11fbad`.
+- Acerca de: instrucciones concretas de instalación, retirada de aviso y enlace a versiones anteriores.
+- Ruta `/0.4.28-dev/`. Versiones anteriores conservadas.
+- Pendiente validación visual y offline en Safari.
