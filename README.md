@@ -40,3 +40,7 @@ Nueve fichas esenciales consensuadas, cuatro grupos con fotografías, glosario e
 
 ## 0.4.33-dev
 Ajustes iniciales de los nueve controles esenciales y resumen desplegable. MUTE desactivado por norma general, phantom durante la grabación con SM-10 y MAIN L/R en U (0 dB). Correcciones de contraste y botón Cerrar. Se conserva la comprobación eléctrica pendiente.
+
+
+## 0.4.34-dev
+Mesa interactiva: dos modos de consulta, vistas superior/posterior, zonas ampliadas y fichas en diálogo con navegación dentro de la zona o categoría. Conserva los 49 textos, las fotografías y las prácticas.
