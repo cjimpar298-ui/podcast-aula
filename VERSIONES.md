@@ -204,3 +204,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ampliación de GAIN, FADER, PK y +48 V en el paso 3 de Mi primer pódcast.
 - Ruta `/0.4.30-dev/`. Versiones anteriores conservadas.
 - Pendiente validación visual y offline en Safari.
+
+
+## 0.4.31-dev · 19/12/2026
+
+- Origen: `1261861f755a20fdc0da5f7f2087e1e3f27b3063`.
+- Navegación independiente de Mesa en cuatro destinos. Conserva las fichas y los recursos existentes.
+- Ruta `/0.4.31-dev/`. Versiones anteriores conservadas.
+- Nueve comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
