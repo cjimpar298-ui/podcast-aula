@@ -36,3 +36,7 @@ Mesa: menú de cuatro destinos independientes, retorno a Mesa y accesos directos
 
 ## 0.4.32-dev
 Nueve fichas esenciales consensuadas, cuatro grupos con fotografías, glosario en línea y práctica MAIN L/R con dos deslizadores.
+
+
+## 0.4.33-dev
+Ajustes iniciales de los nueve controles esenciales y resumen desplegable. MUTE desactivado por norma general, phantom durante la grabación con SM-10 y MAIN L/R en U (0 dB). Correcciones de contraste y botón Cerrar. Se conserva la comprobación eléctrica pendiente.
