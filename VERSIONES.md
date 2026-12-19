@@ -164,3 +164,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Secuencias visuales de los pasos 3, 4, 6, 7 y 8; finalización y repaso.
 - Ruta `/0.4.25-dev/`. Versiones anteriores conservadas.
 - Validación visual, funcional y Safari pendientes.
+
+
+## 0.4.26-dev · 19/12/2026
+
+- Origen: `362925a4afb51395dd228d833281ef5c3ff32df0`.
+- Seis etapas revisadas, navegación adaptable y retos de conexiones visuales.
+- Ruta `/0.4.26-dev/`. Versiones anteriores conservadas.
+- Validación visual, táctil y Safari pendientes.
