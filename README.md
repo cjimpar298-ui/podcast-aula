@@ -28,3 +28,7 @@ Ajustes de maquetación y recortes XLR en el recorrido inicial.
 
 ## 0.4.30-dev
 Explicaciones ampliadas de GAIN, FADER, PK y +48 V en el paso 3 de Mi primer pódcast. Se conservan las imágenes, MUTE y el reto.
+
+
+## 0.4.31-dev
+Mesa: menú de cuatro destinos independientes, retorno a Mesa y accesos directos al buscador, al recorrido y a los simuladores. Se conservan las 49 fichas y el contenido de cada bloque.
