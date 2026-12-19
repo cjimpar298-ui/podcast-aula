@@ -172,3 +172,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Seis etapas revisadas, navegación adaptable y retos de conexiones visuales.
 - Ruta `/0.4.26-dev/`. Versiones anteriores conservadas.
 - Validación visual, táctil y Safari pendientes.
+
+
+## 0.4.27-dev · 19/12/2026
+
+- Origen: `6eccf6b9b7f84d136221c914b2462f0ceca19c46`.
+- Acerca de: documentación agrupada, cierre accesible y comprobación de caché corregida.
+- Ruta `/0.4.27-dev/`. Versiones anteriores conservadas.
+- Pendiente validación visual y offline en Safari.
