@@ -12,3 +12,7 @@ Asistente de instalación con secuencias visuales, finalización y repaso. Valid
 
 ## 0.4.26-dev
 Recorrido Mi primer pódcast: navegación adaptable, seis etapas visuales y retos de conexión sobre imágenes del equipo. Validación en navegador pendiente.
+
+
+## 0.4.27-dev
+Acerca de: referencias agrupadas, cierre accesible y comprobación de caché alineada con la versión. Validación Safari pendiente.
