@@ -220,3 +220,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Nueve fichas esenciales consensuadas, fotografías, glosario en línea y simulación conjunta MAIN L/R.
 - Ruta `/0.4.32-dev/`. Versiones anteriores conservadas.
 - 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
+
+
+## 0.4.33-dev · 19/12/2026
+
+- Origen: `5e886a588c6b2aaa38d6e1b4a2bcf4a7da5b43dd`.
+- Ajustes iniciales de los nueve controles esenciales, resumen rápido, contraste del esquema y corrección del botón Cerrar.
+- Se mantiene la comprobación eléctrica pendiente y las restricciones de puesta en marcha del equipo.
+- Ruta `/0.4.33-dev/`. Versiones anteriores conservadas.
+- 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
