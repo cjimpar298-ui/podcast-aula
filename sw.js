@@ -1,4 +1,4 @@
-const CACHE_NAME='podcast-aula-0431-shell-1';
+const CACHE_NAME='podcast-aula-0432-shell-1';
 const BASE=self.registration.scope;
 const INDEX_URL=new URL('index.html',BASE).href;
 const CORE=['index.html','manifest.webmanifest','icon.svg',"assets/images/mesa.webp","assets/images/trasera.webp","assets/images/micro.webp","assets/images/frente.webp","assets/images/ha.webp","assets/images/ha_jacks.webp","assets/images/cascos.webp","assets/images/jack.webp","assets/images/usb.webp","assets/images/efectos.webp","assets/images/xlr.webp","assets/images/xlr-cable.webp","assets/images/adaptador-jack.webp","assets/images/cable-trs.webp","assets/images/usb-cable.webp","assets/audacity/recording-device.png","assets/audacity/recording-channels.png","assets/audacity/add-track.png","assets/audacity/mono-track.png","assets/audacity/transport.png","assets/audacity/meter.png","assets/audacity/selection.png","assets/audacity/import.png","assets/audacity/gain.png","assets/audacity/compressor.png","assets/audacity/noise.png","assets/audacity/save.png","assets/audacity/export.png","assets/audacity/recovery.png","assets/audacity/audacity-4-icon.png"].map(path=>new URL(path,BASE).href);
@@ -6,7 +6,7 @@ self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
-  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('podcast-aula-0431-shell-')&&key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('podcast-aula-0432-shell-')&&key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));
 });
 self.addEventListener('fetch',event=>{
   const request=event.request;

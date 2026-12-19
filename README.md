@@ -32,3 +32,7 @@ Explicaciones ampliadas de GAIN, FADER, PK y +48 V en el paso 3 de Mi primer pó
 
 ## 0.4.31-dev
 Mesa: menú de cuatro destinos independientes, retorno a Mesa y accesos directos al buscador, al recorrido y a los simuladores. Se conservan las 49 fichas y el contenido de cada bloque.
+
+
+## 0.4.32-dev
+Nueve fichas esenciales consensuadas, cuatro grupos con fotografías, glosario en línea y práctica MAIN L/R con dos deslizadores.
