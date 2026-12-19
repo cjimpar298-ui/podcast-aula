@@ -212,3 +212,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Navegación independiente de Mesa en cuatro destinos. Conserva las fichas y los recursos existentes.
 - Ruta `/0.4.31-dev/`. Versiones anteriores conservadas.
 - Nueve comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
+
+
+## 0.4.32-dev · 19/12/2026
+
+- Origen: `d22326cb4134b3b863778789b69343cfd589d99e`.
+- Nueve fichas esenciales consensuadas, fotografías, glosario en línea y simulación conjunta MAIN L/R.
+- Ruta `/0.4.32-dev/`. Versiones anteriores conservadas.
+- 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
