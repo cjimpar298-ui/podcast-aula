@@ -229,3 +229,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se mantiene la comprobación eléctrica pendiente y las restricciones de puesta en marcha del equipo.
 - Ruta `/0.4.33-dev/`. Versiones anteriores conservadas.
 - 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
+
+
+## 0.4.34-dev · 19/12/2026
+
+- Origen: `f37d1df6328bb825ae8d294549e703b344ffa1c3`.
+- Mesa interactiva: índice por funciones, vistas superior/posterior, zonas y fichas superpuestas, conservando el contenido de las 49 fichas.
+- Ruta `/0.4.34-dev/`. Versiones anteriores conservadas.
+- 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
