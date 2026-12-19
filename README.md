@@ -8,3 +8,7 @@ Cuatro imágenes de referencia incorporadas de forma local; se mantienen las fot
 
 ## 0.4.25-dev
 Asistente de instalación con secuencias visuales, finalización y repaso. Validación en navegador pendiente.
+
+
+## 0.4.26-dev
+Recorrido Mi primer pódcast: navegación adaptable, seis etapas visuales y retos de conexión sobre imágenes del equipo. Validación en navegador pendiente.
