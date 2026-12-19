@@ -188,3 +188,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Acerca de: instrucciones concretas de instalación, retirada de aviso y enlace a versiones anteriores.
 - Ruta `/0.4.28-dev/`. Versiones anteriores conservadas.
 - Pendiente validación visual y offline en Safari.
+
+
+## 0.4.29-dev · 19/12/2026
+
+- Origen: `5660728299ef72df0ba556be73f91f0234715cfd`.
+- Correcciones de maquetación y encuadres XLR.
+- Ruta `/0.4.29-dev/`. Versiones anteriores conservadas.
+- Pendiente validación visual en Safari.
