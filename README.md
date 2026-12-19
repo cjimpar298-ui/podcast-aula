@@ -20,3 +20,7 @@ Acerca de: referencias agrupadas, cierre accesible y comprobación de caché ali
 
 ## 0.4.28-dev
 Acerca de: instalación paso a paso, textos simplificados y sin enlace a otras versiones.
+
+
+## 0.4.29-dev
+Ajustes de maquetación y recortes XLR en el recorrido inicial.
