@@ -196,3 +196,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Correcciones de maquetación y encuadres XLR.
 - Ruta `/0.4.29-dev/`. Versiones anteriores conservadas.
 - Pendiente validación visual en Safari.
+
+
+## 0.4.30-dev · 19/12/2026
+
+- Origen: `2f16d13ac968d7c163d86e1cf87d541a453c65e9`.
+- Ampliación de GAIN, FADER, PK y +48 V en el paso 3 de Mi primer pódcast.
+- Ruta `/0.4.30-dev/`. Versiones anteriores conservadas.
+- Pendiente validación visual y offline en Safari.
