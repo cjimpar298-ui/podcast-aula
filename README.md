@@ -16,3 +16,7 @@ Recorrido Mi primer pódcast: navegación adaptable, seis etapas visuales y reto
 
 ## 0.4.27-dev
 Acerca de: referencias agrupadas, cierre accesible y comprobación de caché alineada con la versión. Validación Safari pendiente.
+
+
+## 0.4.28-dev
+Acerca de: instalación paso a paso, textos simplificados y sin enlace a otras versiones.
