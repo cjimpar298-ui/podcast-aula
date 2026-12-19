@@ -24,3 +24,7 @@ Acerca de: instalación paso a paso, textos simplificados y sin enlace a otras v
 
 ## 0.4.29-dev
 Ajustes de maquetación y recortes XLR en el recorrido inicial.
+
+
+## 0.4.30-dev
+Explicaciones ampliadas de GAIN, FADER, PK y +48 V en el paso 3 de Mi primer pódcast. Se conservan las imágenes, MUTE y el reto.
