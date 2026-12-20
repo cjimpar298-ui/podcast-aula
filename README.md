@@ -64,3 +64,7 @@ Explorador DSP256: 29 grupos, búsqueda sincronizada por número y categoría, d
 
 ## 0.4.39-dev
 Explorador DSP256 simplificado: único selector por tipo de efecto, sin accesos destacados ni campo numérico. Se muestran rangos completos y fichas de los 29 grupos.
+
+
+## 0.4.40-dev
+Historial contextual de navegación en la sesión: botón Volver a la página visitada anteriormente, con restauración de posición, desplegables y estados de los asistentes. La pantalla inicial y Mi primer pódcast no cambian.

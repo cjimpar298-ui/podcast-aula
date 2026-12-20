@@ -1,0 +1,7 @@
+# QA · Podcast Aula 0.4.40-dev
+
+- Historial de navegación de páginas en memoria, durante la sesión, con un botón contextual superior que sustituye los retornos fijos de Mesa y el enlace duplicado al recorrido. La navegación inferior conserva sus accesos.
+- Captura también los resultados del buscador, enlaces directos a fichas, cambios de sección dentro de Mesa y el acceso a efectos desde DSP256. Retorno con posición de desplazamiento, desplegables, vista y zoom de mesa, ficha de mapa cuando corresponde y controles didácticos. Conserva pasos de instalación, Audacity, diagnóstico y Mi primer pódcast. No restaura controles deshabilitados ni modifica la acreditación de seguridad.
+- El historial no se persiste al recargar, no integra el botón Atrás del navegador, y se limita a 60 entradas; no certifica el estado físico de los equipos. Las acciones internas de avance de un ejercicio no crean entradas de historial.
+- Sin cambios en pantalla inicial, contenido de las 49 fichas, catálogo de efectos, simuladores ni bloqueo de seguridad. Reto y progreso existentes conservados.
+- Sintaxis JS, SW y manifiesto válidos; comparación estática de datos y 22 comprobaciones simuladas con DOM de prueba, incluyendo rutas, búsquedas, retorno de la ficha DSP, estado de asistentes y restauración de posición. Pendiente comprobar en Safari real, especialmente scroll tras carga de imágenes, teclado, foco de diálogos y PWA/offline. No se ha ejecutado un navegador real.
