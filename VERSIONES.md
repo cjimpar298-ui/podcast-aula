@@ -237,3 +237,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Mesa interactiva: índice por funciones, vistas superior/posterior, zonas y fichas superpuestas, conservando el contenido de las 49 fichas.
 - Ruta `/0.4.34-dev/`. Versiones anteriores conservadas.
 - 15 comprobaciones simuladas; pendiente validación visual, táctil y offline en Safari.
+
+
+## 0.4.35-dev · 20/12/2026
+
+- Origen: `891ee10f65cd4860bd4a3e388e7258beaa3b7729`.
+- Retirada de los apartados de imágenes redundantes y de importación privada; referencias oficiales en Acerca de Podcast Aula.
+- Ruta `/0.4.35-dev/`. Versiones anteriores conservadas.
+- Sintaxis y manifiesto comprobados; pendiente validación visual en Safari.
