@@ -325,3 +325,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Fotografías originales conservadas; advertencia visible sobre el montaje incorrecto. Sustitución de fotografías y zonas interactivas pendiente.
 - Ruta `/0.4.44-dev/`. Versiones anteriores conservadas.
 - 13 comprobaciones simuladas y 21 sustituciones textuales comprobadas; pendiente Safari.
+
+
+## 0.4.45-dev · 20/12/2026
+
+- Origen: `8b549e8d701ca29318d59c2b42b891299a09e510`.
+- Cinco tarjetas de equipamiento físico; Audacity conserva su sección. Composición de cuatro referencias de cables, distribución adaptable e introducción revisada.
+- Ruta `/0.4.45-dev/`. Pendiente comprobación visual en Safari.
