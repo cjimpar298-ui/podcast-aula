@@ -272,3 +272,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - No incluye demostraciones sonoras. Se conserva el bloqueo de seguridad y las fichas y simuladores previos.
 - Ruta `/0.4.38-dev/`. Versiones anteriores conservadas.
 - 266 comprobaciones simuladas; pendiente revisión en Safari y comprobación física de los efectos.
+
+
+## 0.4.39-dev · 20/12/2026
+
+- Origen: `91812ed4185dec8b17f85061c1eaf1df6917e5c8`.
+- Explorador DSP256: un único selector agrupado por tipos de efecto, sin accesos destacados ni campo numérico. Se conservan las 29 fichas, sus rangos, la guía y la tabla impresa.
+- Ruta `/0.4.39-dev/`. Versiones anteriores conservadas.
+- 34 comprobaciones simuladas; pendiente revisión en Safari.
