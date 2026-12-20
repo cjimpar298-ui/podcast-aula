@@ -332,3 +332,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `8b549e8d701ca29318d59c2b42b891299a09e510`.
 - Cinco tarjetas de equipamiento físico; Audacity conserva su sección. Composición de cuatro referencias de cables, distribución adaptable e introducción revisada.
 - Ruta `/0.4.45-dev/`. Pendiente comprobación visual en Safari.
+
+
+## 0.4.46-dev · 20/12/2026
+
+- Origen: `c89bb50eb815260046c3047ba0a4689a99718d6b`.
+- Guía de montaje físico en seis pasos y ocho comprobaciones opcionales. Seguridad y navegación contextual conservadas.
+- Ruta `/0.4.46-dev/`. Pendiente comprobación visual en Safari y nuevas fotografías.
