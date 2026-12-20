@@ -245,3 +245,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Retirada de los apartados de imágenes redundantes y de importación privada; referencias oficiales en Acerca de Podcast Aula.
 - Ruta `/0.4.35-dev/`. Versiones anteriores conservadas.
 - Sintaxis y manifiesto comprobados; pendiente validación visual en Safari.
+
+
+## 0.4.36-dev · 20/12/2026
+
+- Origen: `dfc802f7a7e546dd0661d9054ef2e30fa13e6829`.
+- Fotografía interactiva directa superior/posterior, ampliación por botones, 49 fichas revisadas con contenido común y flexible; sin índices, flechas ni glosario superpuesto.
+- Etiqueta técnica: datos y precauciones del fabricante; se conserva el bloqueo de seguridad y el registro técnico.
+- Ruta `/0.4.36-dev/`. Versiones anteriores conservadas.
+- 77 comprobaciones simuladas; pendiente validación visual y táctil en Safari.
