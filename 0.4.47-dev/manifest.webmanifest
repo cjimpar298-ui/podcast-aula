@@ -1,0 +1,21 @@
+{
+  "name": "Podcast Aula · 0.4.47-dev",
+  "short_name": "Podcast Aula 0.4.47",
+  "description": "Guía del estudio escolar: equipos, mesa de mezclas, grabación y ayuda técnica.",
+  "lang": "es-ES",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef4f3",
+  "theme_color": "#103b40",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "./"
+}

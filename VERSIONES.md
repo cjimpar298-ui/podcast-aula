@@ -339,3 +339,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `c89bb50eb815260046c3047ba0a4689a99718d6b`.
 - Guía de montaje físico en seis pasos y ocho comprobaciones opcionales. Seguridad y navegación contextual conservadas.
 - Ruta `/0.4.46-dev/`. Pendiente comprobación visual en Safari y nuevas fotografías.
+
+
+## 0.4.47-dev · 20/12/2026
+
+- Origen: `74a4a07247b5bcd59142eedd49bb964da7b751cf`.
+- Preparación de voces reorganizada y términos interactivos alineados. Bloqueo técnico conservado.
+- Ruta `/0.4.47-dev/`. Pendiente comprobación visual en Safari.
