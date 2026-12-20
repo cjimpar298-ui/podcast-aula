@@ -68,3 +68,7 @@ Explorador DSP256 simplificado: único selector por tipo de efecto, sin accesos 
 
 ## 0.4.40-dev
 Historial contextual de navegación en la sesión: botón Volver a la página visitada anteriormente, con restauración de posición, desplegables y estados de los asistentes. La pantalla inicial y Mi primer pódcast no cambian.
+
+
+## 0.4.41-dev
+Inicio reorganizado en cinco pasos de acceso libre y una opción de ayuda. Se retira el itinerario independiente Mi primer pódcast de la interfaz, conservando código, recursos y progreso previo para la integración posterior de los retos. Historial contextual y navegación inferior conservados.
