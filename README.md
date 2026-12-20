@@ -60,3 +60,7 @@ Revisión editorial de las 49 fichas: detalles técnicos útiles, recomendacione
 
 ## 0.4.38-dev
 Explorador DSP256: 29 grupos, búsqueda sincronizada por número y categoría, definiciones en español, ideas didácticas y guía ilustrada de controles. No incluye muestras de audio.
+
+
+## 0.4.39-dev
+Explorador DSP256 simplificado: único selector por tipo de efecto, sin accesos destacados ni campo numérico. Se muestran rangos completos y fichas de los 29 grupos.
