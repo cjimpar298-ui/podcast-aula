@@ -44,3 +44,7 @@ Ajustes iniciales de los nueve controles esenciales y resumen desplegable. MUTE 
 
 ## 0.4.34-dev
 Mesa interactiva: dos modos de consulta, vistas superior/posterior, zonas ampliadas y fichas en diálogo con navegación dentro de la zona o categoría. Conserva los 49 textos, las fotografías y las prácticas.
+
+
+## 0.4.35-dev
+Retirada de los apartados Fuentes de las imágenes y Mis imágenes · vista privada de la interfaz pública. Referencias de fabricantes en Acerca de Podcast Aula; fotos locales y navegación conservadas.
