@@ -80,3 +80,7 @@ Retos opcionales integrados: equipos, pista mono y exportación; acceso al reto 
 
 ## 0.4.43-dev
 Revisión de enlaces externos: referencias de equipos, manuales de Audacity 3 y 4 y créditos de imágenes. Alternativas de consulta para Depusheng y Takstar, manual HA400 en español. Se mantienen los recursos locales y el resto de la aplicación.
+
+
+## 0.4.44-dev
+Orientación del Takstar SM-10 y elección de antipop metálico o espuma: fichas, montaje, reto y ayuda coherentes. Se conserva la fotografía original con advertencia de montaje incorrecto hasta disponer de imágenes nuevas.

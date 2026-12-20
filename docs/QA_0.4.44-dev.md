@@ -1,0 +1,7 @@
+# QA · Podcast Aula 0.4.44-dev
+
+Fuente: manual oficial Takstar SM-10, instrucciones de montaje 1–3, https://ien.takstar.com/upload/downloadFile/SM-10%20Professional%20Recording%20Microphone%20User%20Manual.pdf . Texto comprobado el 20/12/2026; no se pudo obtener captura de la página. El fabricante identifica la cara por SM-10 y el símbolo cardioide y presenta la espuma como alternativa al antipop; no prohíbe el uso simultáneo. La distancia 15–20 cm y la consideración de higiene escolar son orientaciones didácticas, no especificaciones ni acuerdos del centro.
+
+La usuaria confirma que en la foto la marca queda de espaldas al locutor y que usa ambos accesorios. Se mantiene la imagen sin modificación y se advierte que no debe imitarse el montaje. El recuadro del cuerpo mantiene sus coordenadas y pasa a identificar el cuerpo, no la cápsula. Pendiente fotografía frontal sin accesorios, montaje con antipop, montaje con espuma y vista lateral para revisar puntos interactivos. El reto conserva el formato de pregunta, no se incorporan fotos nuevas.
+
+Cambios en fichas interactivas, montaje, reto, simulación (etiqueta SM-10), fichas de búsqueda y diagnóstico. No se modifica la puerta de seguridad, el historial ni los recursos de imagen. Sintaxis válida; 13 pruebas simuladas de advertencias y aislamiento de secciones, 21 sustituciones textuales comprobadas y comparación estática de datos no afectados. Pendiente prueba en Safari y comprobación física de los demás micrófonos.
