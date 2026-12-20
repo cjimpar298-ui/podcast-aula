@@ -72,3 +72,7 @@ Historial contextual de navegación en la sesión: botón Volver a la página vi
 
 ## 0.4.41-dev
 Inicio reorganizado en cinco pasos de acceso libre y una opción de ayuda. Se retira el itinerario independiente Mi primer pódcast de la interfaz, conservando código, recursos y progreso previo para la integración posterior de los retos. Historial contextual y navegación inferior conservados.
+
+
+## 0.4.42-dev
+Retos opcionales integrados: equipos, pista mono y exportación; acceso al reto MIC desde Micrófonos y al reto de cableado desde el paso XLR del asistente. Se reutilizan las prácticas GAIN/FADER y HA400 existentes, sin repetirlas ni reabrir el itinerario antiguo.
