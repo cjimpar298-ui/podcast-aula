@@ -88,3 +88,7 @@ Orientación del Takstar SM-10 y elección de antipop metálico o espuma: fichas
 
 ## 0.4.45-dev
 Equipamiento: cinco tarjetas de hardware, composición de cuatro imágenes locales de cables y distribución adaptable. Audacity conserva su sección propia.
+
+
+## 0.4.46-dev
+Guía de montaje físico en seis pasos, lista final opcional y seguridad conservada.
