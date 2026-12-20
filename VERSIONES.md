@@ -307,3 +307,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Las prácticas de GAIN/FADER y HA400 permanecen sin duplicaciones. Inicio, historial y seguridad conservados.
 - Ruta `/0.4.42-dev/`. Versiones anteriores conservadas.
 - 27 comprobaciones simuladas; pendiente revisión en Safari.
+
+
+## 0.4.43-dev · 20/12/2026
+
+- Origen: `985343771d819cc3cd61522a4cb004d2e9f59d70`.
+- Revisión de referencias externas de equipos, manuales de Audacity 3 y 4 y 14 rutas originales de capturas. Alternativas de consulta para la mesa, el SM-10 y el HA400.
+- Se mantiene el contenido local, los retos, las fichas y la navegación. No se certifica el acceso desde Safari ni la red del centro.
+- Ruta `/0.4.43-dev/`. Versiones anteriores conservadas.
+- 19 comprobaciones simuladas; auditoría de destinos documentada en QA.
