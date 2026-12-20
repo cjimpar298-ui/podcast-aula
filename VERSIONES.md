@@ -289,3 +289,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Pantalla inicial, fichas, retos y seguridad conservados. Historial propio de la aplicación, no del navegador.
 - Ruta `/0.4.40-dev/`. Versiones anteriores conservadas.
 - 22 comprobaciones simuladas; pendiente revisión en Safari.
+
+
+## 0.4.41-dev · 20/12/2026
+
+- Origen: `ac55295a29bc4be793d531956bcb87b3991929f7`.
+- Inicio reorganizado en cinco pasos y Ayuda, sin accesos duplicados ni itinerario independiente Mi primer pódcast. Código y datos de las actividades conservados para 0.4.42-dev.
+- Se mantiene el historial contextual, la navegación inferior y el contenido de las secciones.
+- Ruta `/0.4.41-dev/`. Versiones anteriores conservadas.
+- 12 comprobaciones simuladas; pendiente revisión en Safari.
