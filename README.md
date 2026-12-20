@@ -56,3 +56,7 @@ Consulta directa sobre la fotografía superior o posterior, sin índice intermed
 
 ## 0.4.37-dev
 Revisión editorial de las 49 fichas: detalles técnicos útiles, recomendaciones concretas y eliminación de dudas de enrutamiento del contenido didáctico. Las validaciones pendientes quedan registradas en docs/REGISTRO_TECNICO_0.4.37-dev.md. Se mantiene la seguridad.
+
+
+## 0.4.38-dev
+Explorador DSP256: 29 grupos, búsqueda sincronizada por número y categoría, definiciones en español, ideas didácticas y guía ilustrada de controles. No incluye muestras de audio.

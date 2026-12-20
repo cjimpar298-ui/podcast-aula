@@ -1,0 +1,7 @@
+# QA · Podcast Aula 0.4.38-dev
+
+- 29 grupos y 256 números conservados según la serigrafía local; seis categorías didácticas, fichas con explicación, ejemplo ficticio y recomendación de uso. No se asignan parámetros acústicos exactos a programas no medidos ni se deducen las siglas LVO o EDM+H.
+- Guía de referencia para selección ENTER, envío FX y retorno EFFECTS con fotografías locales y advertencia de seguridad existente; comprobar mediante escucha de una grabación. La secuencia exacta y rutas de la unidad no han sido verificadas físicamente. Se propone también grabar limpio y editar después.
+- Referencias consultadas: fabricante https://www.depushengaudio.com/depusheng-pa8-professional-audio-mixer.html ; guía de serie alojada por tercero https://manuals.plus/ae/1005009474462575 ; manual PA8 alojado por tercero https://manuals.plus/ae/1005009883894083 ; conceptos generales https://www.izotope.com/community/blog/guide-to-audio-effects y https://www.avid.com/pro-tools/learn/audio-effects/reverb . Las fuentes de serie no prueban el comportamiento específico de la unidad.
+- Tabla impresa en desplegable. Sin demostraciones sonoras, ni cambios en fichas de controles, simuladores, seguridad o rama estable.
+- Sintaxis JS, SW y manifiesto válidos; 266 comprobaciones simuladas, incluyendo todos los números 1–256. Pendiente comprobar controles, fotografía y legibilidad en Safari y despliegue efectivo de Pages.
