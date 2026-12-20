@@ -298,3 +298,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se mantiene el historial contextual, la navegación inferior y el contenido de las secciones.
 - Ruta `/0.4.41-dev/`. Versiones anteriores conservadas.
 - 12 comprobaciones simuladas; pendiente revisión en Safari.
+
+
+## 0.4.42-dev · 20/12/2026
+
+- Origen: `e000ccebc8742a851a0466fc20e23c1bc53ecd36`.
+- Retos opcionales integrados en Equipamiento y las tareas de pista mono y exportación de Audacity. Reutilización del reto MIC desde Micrófonos y del reto de cableado desde el paso XLR del asistente.
+- Las prácticas de GAIN/FADER y HA400 permanecen sin duplicaciones. Inicio, historial y seguridad conservados.
+- Ruta `/0.4.42-dev/`. Versiones anteriores conservadas.
+- 27 comprobaciones simuladas; pendiente revisión en Safari.
