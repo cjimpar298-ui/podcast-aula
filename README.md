@@ -52,3 +52,7 @@ Retirada de los apartados Fuentes de las imágenes y Mis imágenes · vista priv
 
 ## 0.4.36-dev
 Consulta directa sobre la fotografía superior o posterior, sin índice intermedio, flechas ni fichas de glosario superpuestas. Las 49 fichas comparten contenido flexible; se conserva el bloqueo de seguridad del equipo.
+
+
+## 0.4.37-dev
+Revisión editorial de las 49 fichas: detalles técnicos útiles, recomendaciones concretas y eliminación de dudas de enrutamiento del contenido didáctico. Las validaciones pendientes quedan registradas en docs/REGISTRO_TECNICO_0.4.37-dev.md. Se mantiene la seguridad.
