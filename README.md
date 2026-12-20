@@ -76,3 +76,7 @@ Inicio reorganizado en cinco pasos de acceso libre y una opción de ayuda. Se re
 
 ## 0.4.42-dev
 Retos opcionales integrados: equipos, pista mono y exportación; acceso al reto MIC desde Micrófonos y al reto de cableado desde el paso XLR del asistente. Se reutilizan las prácticas GAIN/FADER y HA400 existentes, sin repetirlas ni reabrir el itinerario antiguo.
+
+
+## 0.4.43-dev
+Revisión de enlaces externos: referencias de equipos, manuales de Audacity 3 y 4 y créditos de imágenes. Alternativas de consulta para Depusheng y Takstar, manual HA400 en español. Se mantienen los recursos locales y el resto de la aplicación.
