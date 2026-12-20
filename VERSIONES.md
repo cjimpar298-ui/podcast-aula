@@ -263,3 +263,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se conserva el bloqueo de seguridad y la navegación de 0.4.36-dev.
 - Ruta `/0.4.37-dev/`. Versiones anteriores conservadas.
 - 83 comprobaciones simuladas; pendiente validación en Safari.
+
+
+## 0.4.38-dev · 20/12/2026
+
+- Origen: `d92ceacec1ae3711c82ca86d315ba23a61827069`.
+- Explorador DSP256: seis categorías, 29 grupos de programas, ejemplos de uso escolar y consulta sincronizada por número. Guía ilustrada de referencia y tabla original desplegable.
+- No incluye demostraciones sonoras. Se conserva el bloqueo de seguridad y las fichas y simuladores previos.
+- Ruta `/0.4.38-dev/`. Versiones anteriores conservadas.
+- 266 comprobaciones simuladas; pendiente revisión en Safari y comprobación física de los efectos.
