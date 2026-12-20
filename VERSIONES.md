@@ -280,3 +280,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Explorador DSP256: un único selector agrupado por tipos de efecto, sin accesos destacados ni campo numérico. Se conservan las 29 fichas, sus rangos, la guía y la tabla impresa.
 - Ruta `/0.4.39-dev/`. Versiones anteriores conservadas.
 - 34 comprobaciones simuladas; pendiente revisión en Safari.
+
+
+## 0.4.40-dev · 20/12/2026
+
+- Origen: `7ade23cbd44100f17a3ea9f4c2de38798edd9188`.
+- Historial de navegación contextual durante la sesión, retorno a la sección anterior y recuperación de posición, desplegables, vistas y pasos de aprendizaje.
+- Pantalla inicial, fichas, retos y seguridad conservados. Historial propio de la aplicación, no del navegador.
+- Ruta `/0.4.40-dev/`. Versiones anteriores conservadas.
+- 22 comprobaciones simuladas; pendiente revisión en Safari.
