@@ -316,3 +316,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se mantiene el contenido local, los retos, las fichas y la navegación. No se certifica el acceso desde Safari ni la red del centro.
 - Ruta `/0.4.43-dev/`. Versiones anteriores conservadas.
 - 19 comprobaciones simuladas; auditoría de destinos documentada en QA.
+
+
+## 0.4.44-dev · 20/12/2026
+
+- Origen: `bdf723dfbb3b22ee0af428ea0469f3c05143b655`.
+- Revisión de orientación y accesorios del SM-10: fichas, montaje, reto, simulación y diagnóstico. El manual presenta el antipop metálico y la espuma como alternativas. Se distingue la orientación didáctica de 15–20 cm de las instrucciones del fabricante.
+- Fotografías originales conservadas; advertencia visible sobre el montaje incorrecto. Sustitución de fotografías y zonas interactivas pendiente.
+- Ruta `/0.4.44-dev/`. Versiones anteriores conservadas.
+- 13 comprobaciones simuladas y 21 sustituciones textuales comprobadas; pendiente Safari.
