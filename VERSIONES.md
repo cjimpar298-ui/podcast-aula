@@ -254,3 +254,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Etiqueta técnica: datos y precauciones del fabricante; se conserva el bloqueo de seguridad y el registro técnico.
 - Ruta `/0.4.36-dev/`. Versiones anteriores conservadas.
 - 77 comprobaciones simuladas; pendiente validación visual y táctil en Safari.
+
+
+## 0.4.37-dev · 20/12/2026
+
+- Origen: `e9cb393decd5342b02041c4dcc82058e6faec06e`.
+- Revisadas 49 fichas (35 modificadas); 27 notas de incertidumbre conservadas en el registro técnico de mantenimiento. TAPE/MP3 con redacción acordada, ecualización con frecuencias y escala impresas, advertencias prácticas y precauciones necesarias.
+- Se conserva el bloqueo de seguridad y la navegación de 0.4.36-dev.
+- Ruta `/0.4.37-dev/`. Versiones anteriores conservadas.
+- 83 comprobaciones simuladas; pendiente validación en Safari.
