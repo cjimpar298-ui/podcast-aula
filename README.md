@@ -92,3 +92,7 @@ Equipamiento: cinco tarjetas de hardware, composición de cuatro imágenes local
 
 ## 0.4.46-dev
 Guía de montaje físico en seis pasos, lista final opcional y seguridad conservada.
+
+
+## 0.4.47-dev
+Preparación de voces reorganizada, términos alineados y cinco comprobaciones con bloqueo técnico conservado.
