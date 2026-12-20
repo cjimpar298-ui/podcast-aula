@@ -48,3 +48,7 @@ Mesa interactiva: dos modos de consulta, vistas superior/posterior, zonas amplia
 
 ## 0.4.35-dev
 Retirada de los apartados Fuentes de las imágenes y Mis imágenes · vista privada de la interfaz pública. Referencias de fabricantes en Acerca de Podcast Aula; fotos locales y navegación conservadas.
+
+
+## 0.4.36-dev
+Consulta directa sobre la fotografía superior o posterior, sin índice intermedio, flechas ni fichas de glosario superpuestas. Las 49 fichas comparten contenido flexible; se conserva el bloqueo de seguridad del equipo.
