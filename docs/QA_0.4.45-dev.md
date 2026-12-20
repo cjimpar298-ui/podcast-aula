@@ -1,0 +1,2 @@
+# QA · 0.4.45-dev
+Retirada de Audacity únicamente del catálogo de equipamiento. Composición HTML con las cuatro referencias WebP existentes; sin generar imágenes nuevas. Distribución 3+2 en escritorio, 2+2+1 en móvil y una columna en pantallas estrechas. Introducción revisada y reto conservado. Sintaxis JS y manifiesto válidos; prueba simulada de cinco destinos, cuatro imágenes, introducción y reto. Pendiente comprobación visual en Safari.

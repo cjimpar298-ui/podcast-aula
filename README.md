@@ -84,3 +84,7 @@ Revisión de enlaces externos: referencias de equipos, manuales de Audacity 3 y 
 
 ## 0.4.44-dev
 Orientación del Takstar SM-10 y elección de antipop metálico o espuma: fichas, montaje, reto y ayuda coherentes. Se conserva la fotografía original con advertencia de montaje incorrecto hasta disponer de imágenes nuevas.
+
+
+## 0.4.45-dev
+Equipamiento: cinco tarjetas de hardware, composición de cuatro imágenes locales de cables y distribución adaptable. Audacity conserva su sección propia.
