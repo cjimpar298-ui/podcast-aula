@@ -355,3 +355,11 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Galerías ampliables incorporadas a las explicaciones. El cable TRS real sustituye a la ilustración anterior en la referencia de cableado.
 - Service worker y lista de recursos sin conexión actualizados para incluir las 13 fotografías.
 - Ruta `/0.4.48-dev/`. Pendiente validación visual, táctil y offline en Safari.
+
+
+## 0.4.49-dev · 21/12/2026
+
+- Corrección de la integración fotográfica del SM-10: las fotografías nuevas sustituyen las imágenes antiguas en la ficha, el panel interactivo y el asistente de montaje.
+- Se elimina el recorte de silueta que se aplicaba a las fotografías nuevas y se ajustan las zonas clicables a la imagen frontal.
+- Se retira el aviso que describía la orientación incorrecta de la fotografía anterior.
+- Se conserva el resto de la versión 0.4.48-dev y el catálogo WebP incorporado.
