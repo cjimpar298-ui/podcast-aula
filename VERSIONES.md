@@ -363,3 +363,14 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se elimina el recorte de silueta que se aplicaba a las fotografías nuevas y se ajustan las zonas clicables a la imagen frontal.
 - Se retira el aviso que describía la orientación incorrecta de la fotografía anterior.
 - Se conserva el resto de la versión 0.4.48-dev y el catálogo WebP incorporado.
+
+
+## 0.4.50-dev · 21/12/2026
+
+- Reorganizada la sección del Takstar SM-10 con una explicación práctica y breve.
+- Se incorpora la fotografía original del centro del micrófono sin accesorios, con la marca FRONT visible, recuperada de Google Drive.
+- Selector sencillo para ver el micrófono sin accesorio, con antipop metálico o con espuma. Las dos opciones se explican como alternativas.
+- Se eliminan de esta sección los mapas interactivos con zonas superpuestas, las repeticiones de fotografías y las explicaciones técnicas extensas en primer plano.
+- Se separan uso básico, montaje/conexión e información técnica opcional.
+- El primer paso del asistente de montaje utiliza la fotografía correcta del micrófono orientado hacia el locutor.
+- Actualizado el service worker para incluir la nueva fotografía.
