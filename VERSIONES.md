@@ -398,3 +398,13 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ajustado el panel fotográfico del SM-10 para que cada pieza muestre su fotografía real: espuma, antipop metálico, cuerpo y suspensión, conector XLR y pie.
 - Conservados los recortes y paneles interactivos de los demás equipos, incluido el HA400.
 - Verificada la sintaxis JavaScript de la aplicación.
+
+
+## 0.4.54-dev · 22/12/2026
+
+- Reorganizada la sección del Takstar SM-10 para facilitar su uso por docentes sin conocimientos previos de sonido.
+- Corregida la asignación de fotografías a partir de las tomas originales del centro: vista frontal, antipop metálico instalado, espuma instalada, selector PAD, selector Low-cut, suspensión y pie, y conector XLR inferior.
+- Explicados por separado los dos selectores situados bajo la rejilla: PAD (0 / −10 dB) y Low-cut (filtro de graves), con indicaciones sencillas de uso.
+- Separados orientación, accesorios, controles y montaje/conexión. Eliminada la repetición de instrucciones y la selección confusa de fotografías en esta sección.
+- Actualizada la caché offline y el manifiesto de la aplicación.
+- Verificada la sintaxis JavaScript de todos los bloques de script.
