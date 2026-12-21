@@ -391,3 +391,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Ajuste del panel fotográfico del SM-10: la selección de piezas cambia a la imagen correspondiente, con espuma visible al identificar espuma, cuerpo y suspensión; el antipop metálico y el conector XLR muestran sus fotografías específicas.
 - Se conserva el panel interactivo original del HA400 sin cambios.
 - Verificada la sintaxis JavaScript de la aplicación.
+
+
+## 0.4.53-dev · 21/12/2026
+
+- Ajustado el panel fotográfico del SM-10 para que cada pieza muestre su fotografía real: espuma, antipop metálico, cuerpo y suspensión, conector XLR y pie.
+- Conservados los recortes y paneles interactivos de los demás equipos, incluido el HA400.
+- Verificada la sintaxis JavaScript de la aplicación.
