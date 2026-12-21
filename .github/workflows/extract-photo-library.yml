@@ -38,12 +38,14 @@ jobs:
           PY
       - name: Publish image library to gh-pages
         run: |
+          cp photo-source/MANIFIESTO.csv /tmp/podcast-aula-manifest.csv
+          cp photo-source/README.md /tmp/podcast-aula-readme.md
           git fetch origin gh-pages
           git switch --detach origin/gh-pages
           mkdir -p catalogo-fotografico/seleccion-integrada/imagenes
           cp /tmp/podcast-aula-selected/*.webp catalogo-fotografico/seleccion-integrada/imagenes/
-          cp photo-source/MANIFIESTO.csv catalogo-fotografico/seleccion-integrada/
-          cp photo-source/README.md catalogo-fotografico/seleccion-integrada/
+          cp /tmp/podcast-aula-manifest.csv catalogo-fotografico/seleccion-integrada/MANIFIESTO.csv
+          cp /tmp/podcast-aula-readme.md catalogo-fotografico/seleccion-integrada/README.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalogo-fotografico/seleccion-integrada
