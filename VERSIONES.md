@@ -374,3 +374,13 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Se separan uso básico, montaje/conexión e información técnica opcional.
 - El primer paso del asistente de montaje utiliza la fotografía correcta del micrófono orientado hacia el locutor.
 - Actualizado el service worker para incluir la nueva fotografía.
+
+
+## 0.4.51-dev · 21/12/2026
+
+- Corregido el panel interactivo del Takstar SM-10: cada pieza muestra una fotografía en la que aparece realmente.
+- Espuma: fotografía del SM-10 con espuma colocada sobre la rejilla.
+- Antipop metálico: fotografía independiente del micrófono con el accesorio colocado.
+- Cuerpo, suspensión y pie: fotografía del micrófono con espuma, que permite reconocer la marca FRONT y el conjunto montado.
+- Conector XLR: fotografía específica del conector.
+- Se eliminan los rectángulos superpuestos sobre una imagen que no representaba todas las piezas; se conserva una selección sencilla por botones.
