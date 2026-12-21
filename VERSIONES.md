@@ -408,3 +408,13 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Separados orientación, accesorios, controles y montaje/conexión. Eliminada la repetición de instrucciones y la selección confusa de fotografías en esta sección.
 - Actualizada la caché offline y el manifiesto de la aplicación.
 - Verificada la sintaxis JavaScript de todos los bloques de script.
+
+
+## 0.4.55-dev · 22/12/2026
+
+- Reorganizada la sección del Behringer MicroAMP HA400 para uso docente.
+- Separadas conexiones (INPUT, salidas 1–4 y alimentación 12 V CC) de indicador y reguladores (ON y LEVEL 1–4).
+- Confirmada la ruta de escucha del estudio: salida PHONE de la mesa Depusheng hacia INPUT del HA400.
+- Añadida guía breve de conexión, alimentación y ajuste inicial de volumen.
+- Conservado el reto de cuatro volúmenes individuales y eliminada la galería fotográfica repetida.
+- Actualizados manifiesto y caché offline. Sintaxis JavaScript comprobada.
