@@ -1,0 +1,38 @@
+name: Extract podcast photo catalogue
+
+on:
+  push:
+    paths:
+      - ".github/workflows/extract-catalog.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Extract WebP photographs
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="catalogo-fotografico/podcast-edicion-03.zip"
+          test -f "$archive"
+          mkdir -p /tmp/podcast-catalogue
+          unzip -o "$archive" '*.webp' -d /tmp/podcast-catalogue
+          mapfile -t photos < <(find /tmp/podcast-catalogue -type f -iname '*.webp' | sort)
+          if [ "${#photos[@]}" -ne 13 ]; then
+            echo "Expected 13 WebP photographs, found ${#photos[@]}"
+            exit 1
+          fi
+          for photo in "${photos[@]}"; do
+            cp "$photo" "catalogo-fotografico/$(basename "$photo")"
+          done
+          rm .github/workflows/extract-catalog.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo-fotografico/ .github/workflows/extract-catalog.yml
+          git commit -m "Publish 13 individual podcast catalogue photographs"
+          git push
