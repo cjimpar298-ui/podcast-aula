@@ -1,0 +1,51 @@
+name: Extract integrated Podcast Aula photo library
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'photo-source/**'
+      - '.github/workflows/extract-photo-library.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract and validate selected photos
+        run: |
+          python - <<'PY'
+          import csv, zipfile, pathlib
+          root=pathlib.Path('.')
+          sources={
+            'Edición 01':root/'photo-source/podcast-edicion-01.zip',
+            'Edición 02':root/'photo-source/podcast-edicion-02-seleccion.zip',
+            'Edición 03':root/'photo-source/podcast-edicion-03.zip',
+          }
+          stage=pathlib.Path('/tmp/podcast-aula-selected')
+          stage.mkdir(parents=True,exist_ok=True)
+          with (root/'photo-source/MANIFIESTO.csv').open(encoding='utf-8-sig',newline='') as f:
+            rows=list(csv.DictReader(f))
+          for row in rows:
+            with zipfile.ZipFile(sources[row['edicion_origen']]) as z:
+              matches=[n for n in z.namelist() if pathlib.PurePosixPath(n).name==row['archivo_original']]
+              if len(matches)!=1:
+                raise RuntimeError(f"Archivo ambiguo o ausente: {row['archivo_original']}")
+              (stage/row['archivo_integrado']).write_bytes(z.read(matches[0]))
+          if len(list(stage.glob('*.webp')))!=33:
+            raise RuntimeError('No se han extraído exactamente 33 imágenes')
+          print('Imágenes verificadas:',len(list(stage.glob('*.webp'))))
+          PY
+      - name: Publish image library to gh-pages
+        run: |
+          git fetch origin gh-pages
+          git switch --detach origin/gh-pages
+          mkdir -p catalogo-fotografico/seleccion-integrada/imagenes
+          cp /tmp/podcast-aula-selected/*.webp catalogo-fotografico/seleccion-integrada/imagenes/
+          cp photo-source/MANIFIESTO.csv catalogo-fotografico/seleccion-integrada/
+          cp photo-source/README.md catalogo-fotografico/seleccion-integrada/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo-fotografico/seleccion-integrada
+          git commit -m "Publish integrated photo selection from editions 01-03"
+          git push origin HEAD:gh-pages
