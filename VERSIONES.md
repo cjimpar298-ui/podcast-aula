@@ -384,3 +384,10 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Cuerpo, suspensión y pie: fotografía del micrófono con espuma, que permite reconocer la marca FRONT y el conjunto montado.
 - Conector XLR: fotografía específica del conector.
 - Se eliminan los rectángulos superpuestos sobre una imagen que no representaba todas las piezas; se conserva una selección sencilla por botones.
+
+
+## 0.4.52-dev · 21/12/2026
+
+- Ajuste del panel fotográfico del SM-10: la selección de piezas cambia a la imagen correspondiente, con espuma visible al identificar espuma, cuerpo y suspensión; el antipop metálico y el conector XLR muestran sus fotografías específicas.
+- Se conserva el panel interactivo original del HA400 sin cambios.
+- Verificada la sintaxis JavaScript de la aplicación.
