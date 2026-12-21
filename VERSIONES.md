@@ -346,3 +346,12 @@ La candidata se publica para pruebas. No se considera validada ni definitiva has
 - Origen: `74a4a07247b5bcd59142eedd49bb964da7b751cf`.
 - Preparación de voces reorganizada y términos interactivos alineados. Bloqueo técnico conservado.
 - Ruta `/0.4.47-dev/`. Pendiente comprobación visual en Safari.
+
+
+## 0.4.48-dev · 21/12/2026
+
+- Origen: actualización de 0.4.47-dev, conservando la estructura y las funciones existentes.
+- Integradas las 13 fotografías WebP de la edición 03 en las secciones de micrófonos, HA400, cableado y montaje. Se mantienen los mapas interactivos y las fotografías anteriores que sirven de base a sus anotaciones.
+- Galerías ampliables incorporadas a las explicaciones. El cable TRS real sustituye a la ilustración anterior en la referencia de cableado.
+- Service worker y lista de recursos sin conexión actualizados para incluir las 13 fotografías.
+- Ruta `/0.4.48-dev/`. Pendiente validación visual, táctil y offline en Safari.
